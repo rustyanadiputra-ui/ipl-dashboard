@@ -80,7 +80,7 @@ new Chart(document.getElementById('cWeek'),{type:'line',data:{labels:Object.keys
  options:{plugins:{legend:{display:false}},scales:{y:{ticks:{callback:v=>fmt(v)}}}}});
 new Chart(document.getElementById('cChan'),{type:'bar',data:{labels:Object.keys(D.channels),
  datasets:[{data:Object.values(D.channels),backgroundColor:'#6a6a6a',borderRadius:6}]},
- options:{plugins:{legend:{display:false}},scales:{y:{ticks:{callback:v=>fmt(v)}},x:{grid:{display:false}}}}});}
+ options:{indexAxis:'y',plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>num(c.raw)+' view'}}},scales:{x:{ticks:{callback:v=>fmt(v),maxTicksLimit:5}},y:{grid:{display:false},ticks:{font:{size:13,weight:'500'},color:'#f5f5f7'}}}}});}
 const CH=Object.keys(D.channels);
 let rows=D.matches.map(m=>({...m,match:m.teams.join(' vs ')})),sk='mw',sd=-1;
 function draw(){const q=document.getElementById('q').value.toLowerCase();
