@@ -2,7 +2,7 @@ name: Update dashboard IPL
 
 on:
   schedule:
-    - cron: "0 2 * * 3"   # tiap Rabu 09.00 WIB
+    - cron: "17 1 * * *"  # tiap hari 08.17 WIB
   workflow_dispatch:       # bisa dijalankan manual dari tab Actions
 
 permissions:
