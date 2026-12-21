@@ -10,7 +10,7 @@
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display",Inter,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--txt);-webkit-font-smoothing:antialiased;letter-spacing:-.01em}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px 48px}
-.band{display:flex;align-items:center;gap:20px;background:linear-gradient(135deg,#825d87 0%,#5e4262 100%);margin:0 -20px 28px;padding:28px 28px;position:relative;overflow:hidden}
+.band{display:flex;align-items:center;gap:20px;background:linear-gradient(135deg,#825d87 0%,#5e4262 100%);margin:20px 0 14px;padding:28px 28px;border-radius:24px;position:relative;overflow:hidden}
 .band:after{content:'';position:absolute;right:-80px;bottom:-110px;width:340px;height:180px;border:1.5px solid rgba(255,255,255,.25);border-radius:50%}
 .band .ipl-logo{height:84px;width:auto;flex:none}
 .band .goat-logo{height:44px;width:auto;flex:none;margin-left:auto;opacity:.95;position:relative;z-index:1}
@@ -33,7 +33,7 @@ tr.f td{color:var(--acc);font-weight:600}
 input{font:inherit;background:var(--card2);border:0;color:var(--txt);border-radius:12px;padding:11px 14px;width:100%;max-width:320px;margin-bottom:12px;outline:none}
 @media(max-width:820px){.grid{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){
- .wrap{padding:0 14px 40px}.band{margin:0 -14px 18px;padding:22px 18px;gap:14px;flex-wrap:wrap}
+ .wrap{padding:0 14px 40px}.band{margin:14px 0 10px;padding:22px 18px;border-radius:20px;gap:14px;flex-wrap:wrap}
  .band .ipl-logo{height:64px}.band .goat-logo{height:28px;position:absolute;top:18px;right:18px}
  .kpis{gap:10px}.kpi,.card{padding:16px;border-radius:18px}.kpi .v{font-size:22px}.kpi .l{font-size:12px}
  .grid{gap:10px;margin-bottom:10px}.ch{height:280px}.ch.s{height:220px}
