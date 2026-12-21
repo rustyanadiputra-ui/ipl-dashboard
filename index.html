@@ -3,24 +3,28 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IPL 2026 – Penonton YouTube</title>
 <meta name="claude:search" content="Dashboard tidak resmi penonton YouTube Indonesian Padel League 2026. Menampilkan total dan rata-rata view per tim, tren per match week, porsi per kanal penyiar, dan tabel semua laga yang bisa dicari. Tema gelap dengan grafik batang dan tabel.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Space+Mono:ital,wght@0,400;0,700;1,700&display=swap">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <style>
-:root{--bg:#0f1115;--card:#181b22;--line:#2a2f3a;--txt:#e8eaed;--mut:#9aa0a6;--acc:#f5b400;--oth:#5b6b82}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt)}
+:root{--bg:#0f0f0f;--card:#171717;--line:#3c3c3c;--txt:#ffffff;--mut:#dfd3c7;--acc:#b48eb7;--oth:#6a6a6a;--violet:#825d87}
+*{box-sizing:border-box}body{margin:0;font-family:Figtree,system-ui,sans-serif;background:var(--bg);color:var(--txt)}
 .wrap{max-width:1200px;margin:0 auto;padding:24px}
-h1{font-size:22px;margin:0 0 4px}.sub{color:var(--mut);font-size:13px;margin-bottom:20px}
+h1{font-family:'Space Mono',monospace;font-weight:700;font-size:clamp(22px,4vw,36px);line-height:1.1;margin:0 0 6px}
+.band{background:var(--violet);margin:-24px -24px 20px;padding:28px 24px 22px;position:relative;overflow:hidden}
+.band .sub{color:#eae4df;margin:0}.band .ey{font-weight:600;font-size:12px;letter-spacing:.1em;color:#cfaabc;margin-bottom:8px}
+.band:after{content:'';position:absolute;right:-60px;bottom:-90px;width:320px;height:160px;border:2px solid #b48eb7;border-radius:50%;opacity:.6}.sub{color:var(--mut);font-size:13px;margin-bottom:20px}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:16px}
-.kpi,.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
-.kpi .l{color:var(--mut);font-size:12px}.kpi .v{font-size:26px;font-weight:700;margin-top:6px}.kpi .v.acc{color:var(--acc)}
+.kpi,.card{background:var(--card);border:1px solid var(--line);border-radius:0;padding:16px}
+.kpi .l{color:var(--mut);font-size:12px}.kpi .v{font-family:'Space Mono',monospace;font-size:26px;font-weight:700;margin-top:6px}.kpi .v.acc{color:var(--acc)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}@media(max-width:820px){.grid{grid-template-columns:1fr}}
 .card h2{font-size:14px;margin:0 0 12px;color:var(--mut);font-weight:600}
 table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:8px;border-bottom:1px solid var(--line);text-align:left}
 th{color:var(--mut);font-weight:600;cursor:pointer;user-select:none}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 tr.f td{color:var(--acc);font-weight:600}
-input{background:#0f1115;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:8px 10px;width:260px;margin-bottom:10px}
+input{background:#0f1115;border:1px solid var(--line);color:var(--txt);border-radius:0;padding:8px 10px;width:260px;margin-bottom:10px}
 </style></head><body><div class="wrap">
-<h1>Indonesian Padel League 2026 · Penonton YouTube</h1>
-<div class="sub">Update terakhir: <b id="upd"></b> · MW1–MW12 · gabungan 4 kanal · view = live + replay · tidak resmi, dari data publik YouTube</div>
+<div class="band"><div class="ey">GOAT ARENA · AUBRY PADEL INDONESIA</div><h1>Indonesian Padel League 2026 · Penonton YouTube</h1>
+<div class="sub">Update terakhir: <b id="upd"></b> · MW1–MW12 · gabungan 4 kanal · view = live + replay · tidak resmi, dari data publik YouTube</div></div>
 <div class="kpis" id="kpis"></div>
 <div class="grid">
  <div class="card"><h2>Total view per tim</h2><canvas id="cTotal" height="260"></canvas></div>
@@ -49,17 +53,17 @@ const k=[['Total view liga',fmt(D.total_views)],['Jumlah laga',D.n_matches],
  ['Laga terbanyak',topM?fmt(topM.total)+' · '+topM.teams.join(' vs '):'-']];
 document.getElementById('kpis').innerHTML=k.map(x=>`<div class="kpi"><div class="l">${x[0]}</div><div class="v ${x[2]?'acc':''}" style="${String(x[1]).length>12?'font-size:16px':''}">${x[1]}</div></div>`).join('');
 if(window.Chart){Chart.defaults.color='#9aa0a6';Chart.defaults.borderColor='#2a2f3a';
-const col=a=>a.map(t=>t.team===F?'#f5b400':'#5b6b82');
+const col=a=>a.map(t=>t.team===F?'#b48eb7':'#6a6a6a');
 const hbar=(id,rows,key)=>new Chart(document.getElementById(id),{type:'bar',
  data:{labels:rows.map(t=>t.team),datasets:[{data:rows.map(t=>t[key]),backgroundColor:col(rows),borderRadius:4}]},
  options:{indexAxis:'y',plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>num(c.raw)+' view'+(key==='total'?' · '+rows[c.dataIndex].matches+' laga':'')}}},
   scales:{x:{ticks:{callback:v=>fmt(v)}},y:{grid:{display:false}}}}});
 hbar('cTotal',D.by_total,'total');hbar('cAvg',D.by_avg,'avg');
 new Chart(document.getElementById('cWeek'),{type:'line',data:{labels:Object.keys(D.weeks).map(w=>'MW'+w),
- datasets:[{data:Object.values(D.weeks),borderColor:'#f5b400',backgroundColor:'#f5b400',tension:.25}]},
+ datasets:[{data:Object.values(D.weeks),borderColor:'#b48eb7',backgroundColor:'#b48eb7',tension:.25}]},
  options:{plugins:{legend:{display:false}},scales:{y:{ticks:{callback:v=>fmt(v)}}}}});
 new Chart(document.getElementById('cChan'),{type:'bar',data:{labels:Object.keys(D.channels),
- datasets:[{data:Object.values(D.channels),backgroundColor:'#5b6b82',borderRadius:4}]},
+ datasets:[{data:Object.values(D.channels),backgroundColor:'#6a6a6a',borderRadius:4}]},
  options:{plugins:{legend:{display:false}},scales:{y:{ticks:{callback:v=>fmt(v)}},x:{grid:{display:false}}}}});}
 const CH=Object.keys(D.channels);
 let rows=D.matches.map(m=>({...m,match:m.teams.join(' vs ')})),sk='mw',sd=-1;
