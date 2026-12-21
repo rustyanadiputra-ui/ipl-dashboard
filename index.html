@@ -77,7 +77,7 @@ const hbar=(id,rows,key)=>new Chart(document.getElementById(id),{type:'bar',
 hbar('cTotal',D.by_total,'total');hbar('cAvg',D.by_avg,'avg');
 new Chart(document.getElementById('cWeek'),{type:'line',data:{labels:Object.keys(D.weeks).map(w=>'MW'+w),
  datasets:[{data:Object.values(D.weeks),borderColor:'#b48eb7',backgroundColor:'#b48eb7',tension:.25}]},
- options:{plugins:{legend:{display:false}},scales:{y:{ticks:{callback:v=>fmt(v)}}}}});
+ options:{plugins:{legend:{display:false}},scales:{y:{ticks:{callback:v=>fmt(v),maxTicksLimit:5}},x:{grid:{display:false},title:{display:innerWidth<600,text:'Match week'},ticks:{autoSkip:false,maxRotation:0,minRotation:0,font:{size:innerWidth<600?11:12},callback:function(v){const l=this.getLabelForValue(v);return innerWidth<600?l.replace('MW',''):l}}}}}});
 new Chart(document.getElementById('cChan'),{type:'bar',data:{labels:Object.keys(D.channels),
  datasets:[{data:Object.values(D.channels),backgroundColor:'#6a6a6a',borderRadius:6}]},
  options:{indexAxis:'y',plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>num(c.raw)+' view'}}},scales:{x:{ticks:{callback:v=>fmt(v),maxTicksLimit:5}},y:{grid:{display:false},ticks:{font:{size:13,weight:'500'},color:'#f5f5f7'}}}}});}
