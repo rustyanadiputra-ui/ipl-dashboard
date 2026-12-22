@@ -58,6 +58,12 @@ input{font:inherit;background:var(--card2);border:0;color:var(--txt);border-radi
 .more{font:inherit;font-size:14px;font-weight:600;color:var(--acc);background:none;border:0;padding:12px 0 0;cursor:pointer}
 tr.f td:nth-child(2){color:var(--acc)}
 #pTbl td:first-child{white-space:normal;min-width:120px}#pTbl tr.f td:first-child{color:var(--acc)}
+#t-kls,#t-hsl,#t-pmn{max-width:780px;margin:0 auto}
+details.card summary{list-style:none;cursor:pointer}details.card summary::-webkit-details-marker{display:none}
+details.card summary h2{margin:0;display:flex;align-items:center;gap:8px}details.card summary h2:after{content:'›';margin-left:auto;color:var(--mut);font-size:20px;transition:transform .2s}
+details.card[open] summary h2:after{transform:rotate(90deg)}details.card[open] summary{margin-bottom:14px}
+.cnt{font-size:12px;font-weight:600;color:var(--mut);background:var(--card2);border-radius:999px;padding:2px 8px}
+.card{margin-bottom:14px}.grid .card{margin-bottom:0}
 @media(max-width:820px){.grid{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){
  .wrap{padding:0 14px 40px}.band{margin:14px 0 10px;padding:22px 18px;border-radius:20px;gap:14px;flex-wrap:wrap}
@@ -82,17 +88,17 @@ tr.f td:nth-child(2){color:var(--acc)}
 <div class="card"><h2>Semua laga</h2>
 <input id="q" placeholder="Cari tim…"><div class="tw"><table id="tbl"><thead><tr>
 <th data-k="mw" class="n">MW</th><th data-k="match">Laga</th><th class="n hm">GOERS</th><th class="n hm">IPL Official</th><th class="n hm">PB Padel</th><th class="n hm">House of Amartha</th><th data-k="total" class="n">Total</th>
-</tr></thead><tbody></tbody></table></div></div>
+</tr></thead><tbody></tbody></table></div><button id="tMore" class="more">Tampilkan semua</button></div>
 </section>
 <section id="t-kls" class="tp">
  <div class="seg" data-g="kc"><button data-v="men" class="on">Putra</button><button data-v="women">Putri</button></div>
- <div class="card"><h2>Klasemen resmi</h2><p class="note">Klasemen resmi Squad Battle dari SKOR. Selisih partai &amp; selisih set ikut tabel SKOR. View = total penonton YouTube tim.</p>
+ <div class="card"><h2>Klasemen resmi</h2><p class="note">Klasemen resmi Squad Battle (SKOR). View = total penonton YouTube tim.</p>
  <div class="tw"><table id="kTbl"><thead><tr><th class="n">#</th><th>Tim</th><th class="n">Main</th><th class="n">M/K</th><th class="n">Poin</th><th class="n hm">± Partai</th><th class="n hm">± Set</th><th class="n">View</th></tr></thead><tbody></tbody></table></div></div>
 </section>
 <section id="t-hsl" class="tp">
  <select id="hTeam" class="sel"></select>
  <div class="card"><h2>Laga berikutnya</h2><div id="next"></div></div>
- <div class="card" id="pendCard"><h2>Belum dimainkan</h2><p class="note">Jadwalnya sudah lewat tapi hasilnya belum ada di SKOR (ditunda atau belum diinput).</p><div id="pend"></div></div>
+ <details class="card" id="pendCard"><summary><h2>Belum dimainkan <span id="pendN" class="cnt"></span></h2></summary><p class="note">Jadwalnya sudah lewat tapi hasilnya belum ada di SKOR (ditunda atau belum diinput).</p><div id="pend"></div></details>
  <div class="card"><h2>Hasil</h2><p class="note">Skor = jumlah partai yang dimenangkan (3 putra + 1 putri). Ketuk laga untuk detail.</p><div id="res"></div><button id="hMore" class="more">Tampilkan semua</button></div>
 </section>
 <section id="t-pmn" class="tp">
@@ -123,24 +129,28 @@ const k=[['Total view liga',fmt(D.total_views)],['Jumlah laga',D.n_matches],
 document.getElementById('kpis').innerHTML=k.map(x=>`<div class="kpi"><div class="l">${x[0]}</div><div class="v ${x[2]?'acc':''}" style="${String(x[1]).length>12?'font-size:17px;letter-spacing:-.01em':''}">${x[1]}</div></div>`).join('');
 if(window.Chart){Chart.defaults.color='#a1a1a6';Chart.defaults.borderColor='rgba(255,255,255,.08)';Chart.defaults.font.family='-apple-system,BlinkMacSystemFont,Inter,sans-serif';Chart.defaults.maintainAspectRatio=false;
 const col=a=>a.map(t=>t.team===F?'#c9a6cc':'#4a4a4e');
+const SN={'Belio Midnight':'Belio M.','House of Amartha':'HOA','Dewa United':'Dewa Utd','IPL Official':'IPL'};const sh=l=>innerWidth<600&&SN[l]?SN[l]:l;
 const hbar=(id,rows,key)=>new Chart(document.getElementById(id),{type:'bar',
  data:{labels:rows.map(t=>t.team),datasets:[{data:rows.map(t=>t[key]),backgroundColor:col(rows),borderRadius:6}]},
  options:{indexAxis:'y',plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>num(c.raw)+' view'+(key==='total'?' · '+rows[c.dataIndex].matches+' laga':'')}}},
-  scales:{x:{ticks:{callback:v=>fmt(v)}},y:{grid:{display:false}}}}});
+  scales:{x:{ticks:{callback:v=>fmt(v),maxTicksLimit:6}},y:{grid:{display:false},ticks:{callback:function(v){return sh(this.getLabelForValue(v))}}}}}});
 hbar('cTotal',D.by_total,'total');hbar('cAvg',D.by_avg,'avg');
 new Chart(document.getElementById('cWeek'),{type:'line',data:{labels:Object.keys(D.weeks).map(w=>'MW'+w),
- datasets:[{data:Object.values(D.weeks),borderColor:'#b48eb7',backgroundColor:'#b48eb7',tension:.25}]},
- options:{plugins:{legend:{display:false}},scales:{y:{ticks:{callback:v=>fmt(v),maxTicksLimit:5}},x:{grid:{display:false},title:{display:innerWidth<600,text:'Match week'},ticks:{autoSkip:false,maxRotation:0,minRotation:0,font:{size:innerWidth<600?11:12},callback:function(v){const l=this.getLabelForValue(v);return innerWidth<600?l.replace('MW',''):l}}}}}});
+ datasets:[{data:Object.values(D.weeks),borderColor:'#c9a6cc',backgroundColor:'rgba(201,166,204,.12)',fill:true,cubicInterpolationMode:'monotone',pointRadius:3}]},
+ options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>num(c.raw)+' view'}}},scales:{y:{beginAtZero:true,ticks:{callback:v=>fmt(v),maxTicksLimit:5}},x:{grid:{display:false},title:{display:innerWidth<600,text:'Match week'},ticks:{autoSkip:false,maxRotation:0,minRotation:0,font:{size:innerWidth<600?11:12},callback:function(v){const l=this.getLabelForValue(v);return innerWidth<600?l.replace('MW',''):l}}}}}});
 new Chart(document.getElementById('cChan'),{type:'bar',data:{labels:Object.keys(D.channels),
  datasets:[{data:Object.values(D.channels),backgroundColor:'#6a6a6a',borderRadius:6}]},
- options:{indexAxis:'y',plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>num(c.raw)+' view'}}},scales:{x:{ticks:{callback:v=>fmt(v),maxTicksLimit:5}},y:{grid:{display:false},ticks:{font:{size:13,weight:'500'},color:'#f5f5f7'}}}}});}
+ options:{indexAxis:'y',plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>num(c.raw)+' view'}}},scales:{x:{ticks:{callback:v=>fmt(v),maxTicksLimit:5}},y:{grid:{display:false},ticks:{font:{size:13,weight:'500'},color:'#f5f5f7',callback:function(v){return sh(this.getLabelForValue(v))}}}}}});}
 const CH=Object.keys(D.channels);
+document.querySelector('#tbl thead tr').innerHTML='<th data-k="mw" class="n">MW</th><th data-k="match">Laga</th>'+CH.map(c=>`<th class="n hm">${c}</th>`).join('')+'<th data-k="total" class="n">Total</th>';
+let tAll=false;
 let rows=D.matches.map(m=>({...m,match:m.teams.join(' vs ')})),sk='mw',sd=-1;
 function draw(){const q=document.getElementById('q').value.toLowerCase();
  const r=rows.filter(m=>m.match.toLowerCase().includes(q)).sort((a,b)=>{const x=a[sk]??'',y=b[sk]??'';return (x>y?1:x<y?-1:0)*sd});
- document.querySelector('#tbl tbody').innerHTML=r.map(m=>`<tr class="${m.teams.includes(F)?'f':''}"><td class="n">${m.mw??'-'}</td><td>${m.match}</td>${CH.map(c=>`<td class="n hm">${m.by_channel[c]?num(m.by_channel[c]):'-'}</td>`).join('')}<td class="n"><b>${num(m.total)}</b></td></tr>`).join('');}
+ const tm=document.getElementById('tMore');tm.style.display=r.length>15?'':'none';tm.textContent=tAll?'Tampilkan 15 teratas':'Tampilkan semua ('+r.length+')';
+ document.querySelector('#tbl tbody').innerHTML=(tAll||q?r:r.slice(0,15)).map(m=>`<tr class="${m.teams.includes(F)?'f':''}"><td class="n">${m.mw??'-'}</td><td>${m.match}</td>${CH.map(c=>`<td class="n hm">${m.by_channel[c]?num(m.by_channel[c]):'-'}</td>`).join('')}<td class="n"><b>${num(m.total)}</b></td></tr>`).join('');}
 document.querySelectorAll('#tbl th').forEach(th=>th.onclick=()=>{const kk=th.dataset.k;if(!kk)return;sd=(sk===kk)?-sd:-1;sk=kk;draw();});
-document.getElementById('q').oninput=draw;draw();
+document.getElementById('q').oninput=draw;document.getElementById('tMore').onclick=()=>{tAll=!tAll;draw();};draw();
 
 // ---------- tab & data liga
 const $=id=>document.getElementById(id);
@@ -177,7 +187,7 @@ function drawLeague(){
  const pl0=f=>f.rubbers.some(r=>r.done);
  const up=fxSorted.filter(f=>!pl0(f)&&flt(f)&&!isPast(f)).slice(0,6),pend=fxSorted.filter(f=>!pl0(f)&&flt(f)&&isPast(f)),dnAll=fxSorted.filter(f=>pl0(f)&&flt(f)).reverse(),dn=hAll?dnAll:dnAll.slice(0,10);
  $('next').innerHTML=up.length?up.map(f=>fxHtml(f,false)).join(''):'<p class="note">Tidak ada jadwal berikutnya.</p>';
- $('pend').innerHTML=pend.map(f=>fxHtml(f,false)).join('');$('pendCard').style.display=pend.length?'':'none';
+ $('pend').innerHTML=pend.map(f=>fxHtml(f,false)).join('');$('pendCard').style.display=pend.length?'':'none';$('pendN').textContent=pend.length;
  $('res').innerHTML=dn.length?dn.map(f=>fxHtml(f,true)).join(''):'<p class="note">Belum ada hasil.</p>';
  $('hMore').style.display=dnAll.length>10?'':'none';$('hMore').textContent=hAll?'Tampilkan 10 terbaru':'Tampilkan semua ('+dnAll.length+')';
  $('res').querySelectorAll('.fx .row').forEach(r=>r.onclick=()=>r.parentNode.classList.toggle('open'));
