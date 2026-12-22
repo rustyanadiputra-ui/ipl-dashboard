@@ -198,7 +198,18 @@ def update_views(html):
         return html, False
     videos = collect()
     (HERE / "videos.json").write_text(json.dumps(videos, ensure_ascii=False, indent=1), encoding="utf-8")
-    s = summarize(group_matches(videos))
+    matches = group_matches(videos)
+    # MW resmi dari jadwal situs IPL (judul YouTube kadang salah tulis MW)
+    lm = re.search(r"const L=(\{.*?\});\n", html, re.S)
+    if lm:
+        sch = {(r["home"], r["away"]): r["week"] for r in json.loads(lm.group(1)).get("schedule", [])}
+        for mt in matches:
+            wk = sch.get(tuple(mt["teams"]))
+            if wk and wk != mt["mw"]:
+                print(f"  MW {' vs '.join(mt['teams'])}: judul {mt['mw']} -> jadwal resmi {wk}")
+                mt["mw"] = wk
+            mt["ts"] = mt["mw"] or 0
+    s = summarize(matches)
     s["updated"] = tanggal_wib()
     print(f"Video: {len(videos)} | laga: {s['n_matches']} (lama {old['n_matches']}) | "
           f"total view: {s['total_views']:,} (lama {old['total_views']:,})")
