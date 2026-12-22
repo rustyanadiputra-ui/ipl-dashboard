@@ -4,13 +4,12 @@ Menarik view live/replay IPL 2026 dari 4 kanal YouTube, lalu mengganti data
 di index.html. Kalau hasil tarikan terlihat tidak lengkap (misalnya YouTube
 memblokir), data lama dipertahankan supaya dashboard tidak rusak.
 """
-import json, re, sys
+import json, os, re, sys
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 import yt_dlp
 
 HERE = Path(__file__).resolve().parent
-CACHE_FILE = HERE / "ipl_cache.json"
 INDEX = HERE / "index.html"
 BULAN = ["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"]
 
@@ -43,10 +42,6 @@ def is_ipl(title: str) -> bool:
     return ("PADEL LEAGUE" in t) and ("2026" in t)
 
 
-def teams_in(title: str):
-    t = title.upper()
-    found = [name for name, pat in TEAMS.items() if re.search(pat, t)]
-    return found if len(found) == 2 else None
 
 
 def match_week(title: str):
@@ -79,7 +74,7 @@ def fetch_video(video_id):
 
 
 def collect():
-    cache = load_json(CACHE_FILE, {})  # video_id -> {timestamp, ...}
+    """Tarik daftar replay tiap kanal. Urutan daftar (terbaru dulu) disimpan sebagai pos."""
     videos = []
     for chan, url in CHANNELS.items():
         print(f"  - {chan} ...", flush=True)
@@ -88,56 +83,74 @@ def collect():
         except Exception as ex:
             print(f"    gagal: {ex}")
             continue
-        for e in entries:
+        n = 0
+        for pos, e in enumerate(entries):
             title = e.get("title") or ""
             if not is_ipl(title):
                 continue
-            pair = teams_in(title)
+            pair = ordered_teams(title, TEAMS)
             if not pair:
                 continue
-            live = e.get("live_status")
-            if live in ("is_upcoming", "is_live"):
+            if e.get("live_status") in ("is_upcoming", "is_live"):
                 continue
-            vid = e.get("id")
             views = e.get("view_count")
-            c = cache.get(vid)
-            if c is None or views is None:
-                d = fetch_video(vid)
-                if d.get("live_status") in ("is_upcoming", "is_live"):
-                    continue
-                c = {"timestamp": d.get("release_timestamp") or d.get("timestamp") or 0}
-                cache[vid] = c
-                if views is None:
-                    views = d.get("view_count") or 0
-            videos.append({
-                "id": vid, "channel": chan, "title": title, "views": int(views or 0),
-                "teams": sorted(pair), "mw": match_week(title), "ts": c["timestamp"],
-            })
-    CACHE_FILE.write_text(json.dumps(cache), encoding="utf-8")
+            if views is None:
+                views = (fetch_video(e.get("id")) or {}).get("view_count") or 0
+            videos.append({"id": e.get("id"), "channel": chan, "title": title, "views": int(views or 0),
+                           "home": pair[0], "away": pair[1], "mw": match_week(title), "pos": pos})
+            n += 1
+        print(f"    {n} video IPL")
     return videos
 
 
 # ---------------------------------------------------------------- aggregate
+def ordered_teams(title, TEAMS):
+    t = title.upper(); found = []
+    for name, pat in TEAMS.items():
+        m = re.search(pat, t)
+        if m: found.append((m.start(), name))
+    found.sort()
+    return [n for _, n in found] if len(found) == 2 else None
+
+def group_by_key(videos):
+    """videos: dicts with channel, home, away, mw, views, pos (0 = newest in that channel)."""
+    # 1) infer missing MW inside each channel from neighbours in upload order
+    by_chan = {}
+    for v in videos: by_chan.setdefault(v["channel"], []).append(v)
+    # MW known per ordered pair from titled channels
+    known = {}
+    for v in videos:
+        if v["mw"]: known.setdefault((v["home"], v["away"]), set()).add(v["mw"])
+    for v in videos:
+        if not v["mw"] and len(known.get((v["home"], v["away"]), ())) == 1:
+            v["mw"] = next(iter(known[(v["home"], v["away"])]))
+    for lst in by_chan.values():
+        lst.sort(key=lambda v: v["pos"])
+        for i, v in enumerate(lst):
+            if v["mw"]: continue
+            newer = next((x["mw"] for x in reversed(lst[:i]) if x["mw"]), None)
+            older = next((x["mw"] for x in lst[i+1:] if x["mw"]), None)
+            if newer and older:
+                if newer == older: v["mw"] = newer
+                elif newer - older == 2: v["mw"] = older + 1
+            elif older and not newer: v["mw"] = older  # newest videos
+            elif newer and not older and newer == 1: v["mw"] = 1
+    # 2) group by ordered pair (+ MW when pair repeats with same home team)
+    matches = {}
+    for v in videos:
+        key = (v["home"], v["away"])
+        m = matches.setdefault(key, {"teams": [v["home"], v["away"]], "mw": v["mw"], "by_channel": {}, "videos": []})
+        if m["mw"] is None and v["mw"]: m["mw"] = v["mw"]
+        m["by_channel"][v["channel"]] = m["by_channel"].get(v["channel"], 0) + v["views"]
+        m["videos"].append(v["id"])
+    out = list(matches.values())
+    for m in out:
+        m["total"] = sum(m["by_channel"].values()); m["ts"] = (m["mw"] or 0); m["date"] = ""
+    return out
+
+
 def group_matches(videos):
-    matches = []
-    for v in sorted(videos, key=lambda x: x["ts"]):
-        target = None
-        for m in matches:
-            if m["teams"] == v["teams"] and abs(m["ts"] - v["ts"]) <= MATCH_WINDOW_SEC \
-                    and v["channel"] not in m["by_channel"]:
-                target = m
-                break
-        if target is None:
-            target = {"teams": v["teams"], "ts": v["ts"], "mw": v["mw"], "by_channel": {}, "videos": []}
-            matches.append(target)
-        target["by_channel"][v["channel"]] = target["by_channel"].get(v["channel"], 0) + v["views"]
-        target["videos"].append(v["id"])
-        if target["mw"] is None and v["mw"] is not None:
-            target["mw"] = v["mw"]
-    for m in matches:
-        m["total"] = sum(m["by_channel"].values())
-        m["date"] = datetime.fromtimestamp(m["ts"], tz=timezone.utc).strftime("%Y-%m-%d") if m["ts"] else ""
-    return matches
+    return group_by_key(videos)
 
 
 def summarize(matches):
@@ -165,7 +178,7 @@ def summarize(matches):
         "by_total": by_total, "by_avg": by_avg,
         "channels": dict(sorted(channels.items(), key=lambda x: -x[1])),
         "weeks": dict(sorted(weeks.items())),
-        "matches": sorted(matches, key=lambda m: -m["ts"]),
+        "matches": sorted(matches, key=lambda m: -(m["mw"] or 0)),
         "focus": FOCUS_TEAM,
     }
 
@@ -180,16 +193,25 @@ def main():
     html = INDEX.read_text(encoding="utf-8")
     m = re.search(r"const D=(\{.*?\});\n", html, re.S)
     old = json.loads(m.group(1))
+    today = tanggal_wib().split(",")[0]
+    if os.environ.get("EVENT") == "schedule" and str(old.get("updated", "")).startswith(today + ","):
+        print(f"Sudah ter-update hari ini ({old['updated']}). Jadwal cadangan dilewati.")
+        return 0
     videos = collect()
-    (HERE / "videos.json").write_text(json.dumps(sorted(videos, key=lambda v: v["ts"]), ensure_ascii=False, indent=1), encoding="utf-8")
+    (HERE / "videos.json").write_text(json.dumps(videos, ensure_ascii=False, indent=1), encoding="utf-8")
     s = summarize(group_matches(videos))
     s["updated"] = tanggal_wib()
     print(f"Video: {len(videos)} | laga: {s['n_matches']} (lama {old['n_matches']}) | "
           f"total view: {s['total_views']:,} (lama {old['total_views']:,})")
-    if s["n_matches"] < old["n_matches"] or s["total_views"] < 0.95 * old["total_views"]:
+    if s["n_matches"] < 0.9 * old["n_matches"] or s["total_views"] < 0.95 * old["total_views"]:
         print("Hasil tarikan lebih kecil dari data lama (kemungkinan YouTube membatasi). "
               "Data lama dipertahankan.")
         return 0
+    for ch, v in old.get("channels", {}).items():
+        if s["channels"].get(ch, 0) < 0.9 * v:
+            print(f"Data kanal {ch} turun jauh ({s['channels'].get(ch, 0):,} vs {v:,}), kemungkinan gagal ditarik. "
+                  "Data lama dipertahankan.")
+            return 0
     new = html[:m.start(1)] + json.dumps(s, ensure_ascii=False) + html[m.end(1):]
     INDEX.write_text(new, encoding="utf-8")
     print("index.html diperbarui:", s["updated"])

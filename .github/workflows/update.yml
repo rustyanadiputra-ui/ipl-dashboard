@@ -2,13 +2,22 @@ name: Update dashboard IPL
 
 on:
   schedule:
-    - cron: "17 1 * * *"  # tiap hari 08.17 WIB
+    # Jadwal utama 08.17 WIB + cadangan. GitHub kadang telat/melewatkan jadwal,
+    # jadi cadangan jalan lagi; kalau hari itu sudah ter-update, script langsung berhenti.
+    - cron: "17 1 * * *"   # 08.17 WIB
+    - cron: "43 3 * * *"   # 10.43 WIB (cadangan)
+    - cron: "13 7 * * *"   # 14.13 WIB (cadangan)
+    - cron: "37 11 * * *"  # 18.37 WIB (cadangan)
   workflow_dispatch:       # bisa dijalankan manual dari tab Actions
   push:                    # jalan juga tiap kali script/workflow diubah
     paths: ["update.py", ".github/workflows/update.yml"]
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-dashboard
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -20,6 +29,8 @@ jobs:
           python-version: "3.12"
       - run: pip install -U -r requirements.txt
       - run: python update.py
+        env:
+          EVENT: ${{ github.event_name }}
       - name: Commit kalau ada perubahan
         run: |
           git config user.name "ipl-dashboard-bot"
