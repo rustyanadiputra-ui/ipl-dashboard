@@ -4,2951 +4,2459 @@
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BELIO MIDNIGHT VS DEWA UNITED PADEL BANTEN MATCH WEEK 12",
   "views": 4400,
-  "teams": [
-   "Belio Midnight",
-   "Dewa United"
-  ],
+  "home": "Belio Midnight",
+  "away": "Dewa United",
   "mw": 12,
-  "ts": 0
+  "pos": 0
  },
  {
   "id": "LHPnvEvYqXA",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS AAS PADEL TEAM MATCH WEEK 12",
   "views": 8000,
-  "teams": [
-   "AAS",
-   "Aubry"
-  ],
+  "home": "Aubry",
+  "away": "AAS",
   "mw": 12,
-  "ts": 0
+  "pos": 1
  },
  {
   "id": "vWwaoMU61AM",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BELIO MIDNIGHT VS EXODIA MATCH WEEK 12",
   "views": 2800,
-  "teams": [
-   "Belio Midnight",
-   "Exodia"
-  ],
+  "home": "Belio Midnight",
+  "away": "Exodia",
   "mw": 12,
-  "ts": 0
+  "pos": 2
  },
  {
   "id": "ubgmqhSDDLY",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS ONIC PADEL MATCH WEEK 12",
   "views": 4400,
-  "teams": [
-   "Aubry",
-   "ONIC"
-  ],
+  "home": "Aubry",
+  "away": "ONIC",
   "mw": 12,
-  "ts": 0
+  "pos": 3
  },
  {
   "id": "gljrxQycB4Y",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BELIO MIDNIGHT VS ASC PADEL TEAM MATCH WEEK 12",
   "views": 3300,
-  "teams": [
-   "ASC",
-   "Belio Midnight"
-  ],
+  "home": "Belio Midnight",
+  "away": "ASC",
   "mw": 12,
-  "ts": 0
+  "pos": 4
  },
  {
   "id": "BWBqc_UGVu4",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS BLACKSTEEL PADEL MATCH WEEK 11",
   "views": 8300,
-  "teams": [
-   "Aubry",
-   "Blacksteel"
-  ],
+  "home": "Aubry",
+  "away": "Blacksteel",
   "mw": 11,
-  "ts": 0
+  "pos": 5
  },
  {
   "id": "1iDe9JaEslE",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - EXODIA VS YASIKA PADEL CLUB MATCH WEEK 11",
   "views": 4100,
-  "teams": [
-   "Exodia",
-   "Yasika"
-  ],
+  "home": "Exodia",
+  "away": "Yasika",
   "mw": 11,
-  "ts": 0
+  "pos": 6
  },
  {
   "id": "AuuMCaxWjes",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS AUBRY PADEL INDONESIA MATCH WEEK 11",
   "views": 11000,
-  "teams": [
-   "Aubry",
-   "Dewa United"
-  ],
+  "home": "Dewa United",
+  "away": "Aubry",
   "mw": 11,
-  "ts": 0
+  "pos": 7
  },
  {
   "id": "sypwR1PpMQo",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - EXODIA VS ROSIADE PADEL CLUB MATCH WEEK 11",
-  "views": 6300,
-  "teams": [
-   "Exodia",
-   "Rosiade"
-  ],
+  "views": 6200,
+  "home": "Exodia",
+  "away": "Rosiade",
   "mw": 11,
-  "ts": 0
+  "pos": 8
  },
  {
   "id": "MRQT37eApBQ",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS BELIO MIDNIGHT MATCH WEEK 11",
   "views": 5300,
-  "teams": [
-   "Belio Midnight",
-   "Dewa United"
-  ],
+  "home": "Dewa United",
+  "away": "Belio Midnight",
   "mw": 11,
-  "ts": 0
+  "pos": 9
  },
  {
   "id": "t-VUEHl4f5U",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS ONIC PADEL MATCH WEEK 11",
   "views": 11000,
-  "teams": [
-   "Dewa United",
-   "ONIC"
-  ],
+  "home": "Dewa United",
+  "away": "ONIC",
   "mw": 11,
-  "ts": 0
+  "pos": 10
  },
  {
   "id": "Pc2CcGTojqc",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - EXODIA VS AAS PADEL TEAM MATCH WEEK 11",
   "views": 9300,
-  "teams": [
-   "AAS",
-   "Exodia"
-  ],
+  "home": "Exodia",
+  "away": "AAS",
   "mw": 11,
-  "ts": 0
+  "pos": 11
  },
  {
   "id": "hwvEY5G0WXs",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AAS PADEL TEAM VS ONIC PADEL MATCH WEEK 10",
   "views": 10000,
-  "teams": [
-   "AAS",
-   "ONIC"
-  ],
+  "home": "AAS",
+  "away": "ONIC",
   "mw": 10,
-  "ts": 0
+  "pos": 12
  },
  {
   "id": "WcVGEDYeL6s",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS BELIO MIDNIGHT MATCH WEEK 10",
   "views": 12000,
-  "teams": [
-   "Aubry",
-   "Belio Midnight"
-  ],
+  "home": "Aubry",
+  "away": "Belio Midnight",
   "mw": 10,
-  "ts": 0
+  "pos": 13
  },
  {
   "id": "4zRLvoCki0M",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AAS PADEL TEAM VS EXODIA MATCH WEEK 10",
   "views": 6400,
-  "teams": [
-   "AAS",
-   "Exodia"
-  ],
+  "home": "AAS",
+  "away": "Exodia",
   "mw": 10,
-  "ts": 0
+  "pos": 14
  },
  {
   "id": "yDVtvkP-4Lo",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS ASC PADEL TEAM MATCH WEEK 10",
   "views": 12000,
-  "teams": [
-   "ASC",
-   "Aubry"
-  ],
+  "home": "Aubry",
+  "away": "ASC",
   "mw": 10,
-  "ts": 0
+  "pos": 15
  },
  {
   "id": "EDmNMu0QYKQ",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS ROSIADE PADEL CLUB MATCH WEEK 10",
   "views": 21000,
-  "teams": [
-   "Aubry",
-   "Rosiade"
-  ],
+  "home": "Aubry",
+  "away": "Rosiade",
   "mw": 10,
-  "ts": 0
+  "pos": 16
  },
  {
   "id": "Pw8bdsiaNGM",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AAS PADEL TEAM VS BLACKSTEEL PADEL MATCH WEEK 10",
   "views": 3900,
-  "teams": [
-   "AAS",
-   "Blacksteel"
-  ],
+  "home": "AAS",
+  "away": "Blacksteel",
   "mw": 10,
-  "ts": 0
+  "pos": 17
  },
  {
   "id": "FCE09Jd1IFg",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS EXODIA MATCH WEEK 9",
   "views": 3800,
-  "teams": [
-   "ASC",
-   "Exodia"
-  ],
+  "home": "ASC",
+  "away": "Exodia",
   "mw": 9,
-  "ts": 0
+  "pos": 18
  },
  {
   "id": "G617S9vA8tk",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BELIO MIDNIGHT VS ONIC PADEL CLUB MATCH WEEK 9",
   "views": 3600,
-  "teams": [
-   "Belio Midnight",
-   "ONIC"
-  ],
+  "home": "Belio Midnight",
+  "away": "ONIC",
   "mw": 9,
-  "ts": 0
+  "pos": 19
  },
  {
   "id": "Hw-3gmL6kZw",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BELIO MIDNIGHT VS ROSIADE PADEL CLUB MATCH WEEK 9",
   "views": 4900,
-  "teams": [
-   "Belio Midnight",
-   "Rosiade"
-  ],
+  "home": "Belio Midnight",
+  "away": "Rosiade",
   "mw": 9,
-  "ts": 0
+  "pos": 20
  },
  {
   "id": "7VztsFtNj4I",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS AAS PADEL TEAM MATCH WEEK 9",
   "views": 2400,
-  "teams": [
-   "AAS",
-   "ASC"
-  ],
+  "home": "ASC",
+  "away": "AAS",
   "mw": 9,
-  "ts": 0
+  "pos": 21
  },
  {
   "id": "ELLMIX21wEg",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BELIO MIDNIGHT VS YASIKA PADEL CLUB MATCH WEEK 9",
   "views": 4100,
-  "teams": [
-   "Belio Midnight",
-   "Yasika"
-  ],
+  "home": "Belio Midnight",
+  "away": "Yasika",
   "mw": 9,
-  "ts": 0
+  "pos": 22
  },
  {
   "id": "FN1b5WKGi6c",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS AUBRY PADEL INDONESIA MATCH WEEK 9",
   "views": 8700,
-  "teams": [
-   "ASC",
-   "Aubry"
-  ],
+  "home": "ASC",
+  "away": "Aubry",
   "mw": 9,
-  "ts": 0
+  "pos": 23
  },
  {
   "id": "h1RwOiabT8Y",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ONIC PADEL VS AAS PADEL TEAM MATCH WEEK 8",
   "views": 3500,
-  "teams": [
-   "AAS",
-   "ONIC"
-  ],
+  "home": "ONIC",
+  "away": "AAS",
   "mw": 8,
-  "ts": 0
+  "pos": 24
  },
  {
   "id": "aJj6M4fPBlQ",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ROSIADE PADEL CLUB VS BLACKSTEEL PADEL MATCH WEEK 8",
   "views": 4100,
-  "teams": [
-   "Blacksteel",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "Blacksteel",
   "mw": 8,
-  "ts": 0
+  "pos": 25
  },
  {
   "id": "8_eJvbtzIwg",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ONIC PADEL VS YASIKA PADEL CLUB  MATCH WEEK 8",
   "views": 2500,
-  "teams": [
-   "ONIC",
-   "Yasika"
-  ],
+  "home": "ONIC",
+  "away": "Yasika",
   "mw": 8,
-  "ts": 0
+  "pos": 26
  },
  {
   "id": "22qANXGrT9Y",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ROSIADE PADEL CLUB VS AUBRY PADEL INDONESIA MATCH WEEK 8",
   "views": 9100,
-  "teams": [
-   "Aubry",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "Aubry",
   "mw": 8,
-  "ts": 0
+  "pos": 27
  },
  {
   "id": "WV98Tm1MwJs",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ROSIADE PADEL CLUB VS ASC PADEL TEAM MATCH WEEK 8",
   "views": 1200,
-  "teams": [
-   "ASC",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "ASC",
   "mw": 8,
-  "ts": 0
+  "pos": 28
  },
  {
   "id": "Yfe19nLL9kQ",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ONIC PADEL VS EXODIA MATCH WEEK 8",
   "views": 1000,
-  "teams": [
-   "Exodia",
-   "ONIC"
-  ],
+  "home": "ONIC",
+  "away": "Exodia",
   "mw": 8,
-  "ts": 0
+  "pos": 29
  },
  {
   "id": "ynH3_x3lCVc",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BLACKSTEEL PADEL VS BELIO MIDNIGHT BORNEO MATCH WEEK 7",
   "views": 491,
-  "teams": [
-   "Belio Midnight",
-   "Blacksteel"
-  ],
+  "home": "Blacksteel",
+  "away": "Belio Midnight",
   "mw": 7,
-  "ts": 0
+  "pos": 30
  },
  {
   "id": "UouJMta1F_E",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AAS PADEL TEAM VS YASIKA PADEL CLUB MATCH WEEK 7",
   "views": 299,
-  "teams": [
-   "AAS",
-   "Yasika"
-  ],
+  "home": "AAS",
+  "away": "Yasika",
   "mw": 7,
-  "ts": 0
+  "pos": 31
  },
  {
   "id": "dDPi6z-3OUg",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BLACKSTEEL PADEL VS DEWA UNITED PADEL BANTEN MATCH WEEK 7",
   "views": 315,
-  "teams": [
-   "Blacksteel",
-   "Dewa United"
-  ],
+  "home": "Blacksteel",
+  "away": "Dewa United",
   "mw": 7,
-  "ts": 0
+  "pos": 32
  },
  {
   "id": "9BQM1-7V_50",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AAS PADEL TEAM VS ASC PADEL TEAM MATCH WEEK 7",
   "views": 228,
-  "teams": [
-   "AAS",
-   "ASC"
-  ],
+  "home": "AAS",
+  "away": "ASC",
   "mw": 7,
-  "ts": 0
+  "pos": 33
  },
  {
   "id": "ZoxR376xP64",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AAS PADEL TEAM VS AUBRY PADEL INDONESIA MATCH WEEK 7",
   "views": 781,
-  "teams": [
-   "AAS",
-   "Aubry"
-  ],
+  "home": "AAS",
+  "away": "Aubry",
   "mw": 7,
-  "ts": 0
+  "pos": 34
  },
  {
   "id": "pyurRToTvrc",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS YASIKA PADEL CLUB MATCH WEEK 6",
   "views": 557,
-  "teams": [
-   "Dewa United",
-   "Yasika"
-  ],
+  "home": "Dewa United",
+  "away": "Yasika",
   "mw": 6,
-  "ts": 0
+  "pos": 35
  },
  {
   "id": "U7e6goxeFkI",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - EXODIA VS BELIO MIDNIGHT BORNEO MATCH WEEK 6",
   "views": 640,
-  "teams": [
-   "Belio Midnight",
-   "Exodia"
-  ],
+  "home": "Exodia",
+  "away": "Belio Midnight",
   "mw": 6,
-  "ts": 0
+  "pos": 36
  },
  {
   "id": "ncWBaWXsirw",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS ROSIADE PADEL CLUB MATCH WEEK 6",
   "views": 539,
-  "teams": [
-   "Dewa United",
-   "Rosiade"
-  ],
+  "home": "Dewa United",
+  "away": "Rosiade",
   "mw": 6,
-  "ts": 0
+  "pos": 37
  },
  {
   "id": "DErK8kyTE-c",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - EXODIA VS AUBRY PADEL INDONESIA MATCH WEEK 6",
   "views": 320,
-  "teams": [
-   "Aubry",
-   "Exodia"
-  ],
+  "home": "Exodia",
+  "away": "Aubry",
   "mw": 6,
-  "ts": 0
+  "pos": 38
  },
  {
   "id": "rhuRDdLZEdM",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS AAS PADEL TEAM MATCH WEEK 6",
   "views": 623,
-  "teams": [
-   "AAS",
-   "Dewa United"
-  ],
+  "home": "Dewa United",
+  "away": "AAS",
   "mw": 6,
-  "ts": 0
+  "pos": 39
  },
  {
   "id": "pzcRmv_YJWw",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - EXODIA VS BLACKSTEEL PADEL MATCH WEEK 6",
   "views": 323,
-  "teams": [
-   "Blacksteel",
-   "Exodia"
-  ],
+  "home": "Exodia",
+  "away": "Blacksteel",
   "mw": 6,
-  "ts": 0
+  "pos": 40
  },
  {
   "id": "DXWA2YWefb8",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS ROSIADE PADEL CLUB  MATCH WEEK 5",
   "views": 5600,
-  "teams": [
-   "ASC",
-   "Rosiade"
-  ],
+  "home": "ASC",
+  "away": "Rosiade",
   "mw": 5,
-  "ts": 0
+  "pos": 41
  },
  {
   "id": "Xx8iruA2bQw",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS YASIKA PADEL CLUB MATCH WEEK 5",
   "views": 12000,
-  "teams": [
-   "Aubry",
-   "Yasika"
-  ],
+  "home": "Aubry",
+  "away": "Yasika",
   "mw": 5,
-  "ts": 0
+  "pos": 42
  },
  {
   "id": "otf9Fp4Fma4",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS BELIO MIDNIGHT BORNEO  MATCH WEEK 5",
   "views": 4600,
-  "teams": [
-   "ASC",
-   "Belio Midnight"
-  ],
+  "home": "ASC",
+  "away": "Belio Midnight",
   "mw": 5,
-  "ts": 0
+  "pos": 43
  },
  {
   "id": "UPaytQQ-e5o",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS EXODIA MATCH WEEK 5",
   "views": 9100,
-  "teams": [
-   "Aubry",
-   "Exodia"
-  ],
+  "home": "Aubry",
+  "away": "Exodia",
   "mw": 5,
-  "ts": 0
+  "pos": 44
  },
  {
   "id": "JbZo4-_0mbY",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS DEWA UNITED PADEL BANTEN MATCH WEEK 5",
   "views": 11000,
-  "teams": [
-   "Aubry",
-   "Dewa United"
-  ],
+  "home": "Aubry",
+  "away": "Dewa United",
   "mw": 5,
-  "ts": 0
+  "pos": 45
  },
  {
   "id": "hxLfDsulHAk",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS BLACKSTEEL PADEL CLUB MATCH WEEK 5",
   "views": 2300,
-  "teams": [
-   "ASC",
-   "Blacksteel"
-  ],
+  "home": "ASC",
+  "away": "Blacksteel",
   "mw": 5,
-  "ts": 0
+  "pos": 46
  },
  {
   "id": "-oM6ybwbJzk",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BLACKSTEEL PADEL VS EXODIA MATCH WEEK 3",
   "views": 484,
-  "teams": [
-   "Blacksteel",
-   "Exodia"
-  ],
+  "home": "Blacksteel",
+  "away": "Exodia",
   "mw": 3,
-  "ts": 0
+  "pos": 47
  },
  {
   "id": "NgqOgfVoh1g",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS DEWA UNITED PADEL BANTEN MATCH WEEK 3",
   "views": 1600,
-  "teams": [
-   "ASC",
-   "Dewa United"
-  ],
+  "home": "ASC",
+  "away": "Dewa United",
   "mw": 3,
-  "ts": 0
+  "pos": 48
  },
  {
   "id": "OD0kAY81OJ0",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BLACKSTEEL PADEL VS ROSIADE PADEL CLUB MATCH WEEK 3",
   "views": 454,
-  "teams": [
-   "Blacksteel",
-   "Rosiade"
-  ],
+  "home": "Blacksteel",
+  "away": "Rosiade",
   "mw": 3,
-  "ts": 0
+  "pos": 49
  },
  {
   "id": "BnjrM764R4A",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS YASIKA PADEL CLUB MATCH WEEK 3",
   "views": 326,
-  "teams": [
-   "ASC",
-   "Yasika"
-  ],
+  "home": "ASC",
+  "away": "Yasika",
   "mw": 3,
-  "ts": 0
+  "pos": 50
  },
  {
   "id": "iVQQuNXJJMc",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BLACKSTEEL PADEL VS AAS PADEL TEAM MATCH WEEK 3",
   "views": 653,
-  "teams": [
-   "AAS",
-   "Blacksteel"
-  ],
+  "home": "Blacksteel",
+  "away": "AAS",
   "mw": 3,
-  "ts": 0
+  "pos": 51
  },
  {
   "id": "rLrUpWCzb8o",
   "channel": "IPL Official",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS ONIC PADEL MATCH WEEK 3",
   "views": 301,
-  "teams": [
-   "ASC",
-   "ONIC"
-  ],
+  "home": "ASC",
+  "away": "ONIC",
   "mw": 3,
-  "ts": 0
+  "pos": 52
  },
  {
   "id": "diKO5NoL7Es",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BELIO MIDNIGHT VS DEWA UNITED PADEL BANTEN MATCH WEEK 12",
   "views": 7800,
-  "teams": [
-   "Belio Midnight",
-   "Dewa United"
-  ],
+  "home": "Belio Midnight",
+  "away": "Dewa United",
   "mw": 12,
-  "ts": 0
+  "pos": 0
  },
  {
   "id": "3BwTKh1EO5U",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS AAS PADEL TEAM MATCH WEEK 12",
   "views": 19000,
-  "teams": [
-   "AAS",
-   "Aubry"
-  ],
+  "home": "Aubry",
+  "away": "AAS",
   "mw": 12,
-  "ts": 0
+  "pos": 1
  },
  {
   "id": "yrN1xZ1B5BY",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BELIO MIDNIGHT VS EXODIA MATCH WEEK 12",
   "views": 8900,
-  "teams": [
-   "Belio Midnight",
-   "Exodia"
-  ],
+  "home": "Belio Midnight",
+  "away": "Exodia",
   "mw": 12,
-  "ts": 0
+  "pos": 2
  },
  {
   "id": "pJdJ8-LIbM4",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS ONIC PADEL MATCH WEEK 12",
   "views": 18000,
-  "teams": [
-   "Aubry",
-   "ONIC"
-  ],
+  "home": "Aubry",
+  "away": "ONIC",
   "mw": 12,
-  "ts": 0
+  "pos": 3
  },
  {
   "id": "1L1_f0KB1vc",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BELIO MIDNIGHT VS ASC PADEL TEAM MATCH WEEK 12",
   "views": 5700,
-  "teams": [
-   "ASC",
-   "Belio Midnight"
-  ],
+  "home": "Belio Midnight",
+  "away": "ASC",
   "mw": 12,
-  "ts": 0
+  "pos": 4
  },
  {
   "id": "uGT9Cw-3fR8",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS BLACKSTEEL PADEL MATCH WEEK 11",
   "views": 15000,
-  "teams": [
-   "Aubry",
-   "Blacksteel"
-  ],
+  "home": "Aubry",
+  "away": "Blacksteel",
   "mw": 11,
-  "ts": 0
+  "pos": 5
  },
  {
   "id": "8NZrdqJKx1A",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - EXODIA VS YASIKA PADEL CLUB MATCH WEEK 11",
   "views": 11000,
-  "teams": [
-   "Exodia",
-   "Yasika"
-  ],
+  "home": "Exodia",
+  "away": "Yasika",
   "mw": 11,
-  "ts": 0
+  "pos": 6
  },
  {
   "id": "mN6FHXQnlsM",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS AUBRY PADEL INDONESIA MATCH WEEK 11",
   "views": 21000,
-  "teams": [
-   "Aubry",
-   "Dewa United"
-  ],
+  "home": "Dewa United",
+  "away": "Aubry",
   "mw": 11,
-  "ts": 0
+  "pos": 7
  },
  {
   "id": "DWOgc3WxBrk",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - EXODIA VS ROSIADE PADEL CLUB MATCH WEEK 11",
   "views": 21000,
-  "teams": [
-   "Exodia",
-   "Rosiade"
-  ],
+  "home": "Exodia",
+  "away": "Rosiade",
   "mw": 11,
-  "ts": 0
+  "pos": 8
  },
  {
   "id": "aDCxIaGrwgA",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS BELIO MIDNIGHT MATCH WEEK 11",
   "views": 6600,
-  "teams": [
-   "Belio Midnight",
-   "Dewa United"
-  ],
+  "home": "Dewa United",
+  "away": "Belio Midnight",
   "mw": 11,
-  "ts": 0
+  "pos": 9
  },
  {
   "id": "o_J3Gq3ZxMU",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS ONIC PADEL MATCH WEEK 11",
   "views": 9700,
-  "teams": [
-   "Dewa United",
-   "ONIC"
-  ],
+  "home": "Dewa United",
+  "away": "ONIC",
   "mw": 11,
-  "ts": 0
+  "pos": 10
  },
  {
   "id": "vIUntSjB9S8",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - EXODIA VS AAS PADEL TEAM MATCH WEEK 11",
   "views": 10000,
-  "teams": [
-   "AAS",
-   "Exodia"
-  ],
+  "home": "Exodia",
+  "away": "AAS",
   "mw": 11,
-  "ts": 0
+  "pos": 11
  },
  {
   "id": "d7MAmjIv508",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AAS PADEL TEAM VS ONIC PADEL MATCH WEEK 10",
   "views": 14000,
-  "teams": [
-   "AAS",
-   "ONIC"
-  ],
+  "home": "AAS",
+  "away": "ONIC",
   "mw": 10,
-  "ts": 0
+  "pos": 12
  },
  {
   "id": "-RD0x7DUtiw",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS BELIO MIDNIGHT MATCH WEEK 10",
   "views": 6900,
-  "teams": [
-   "Aubry",
-   "Belio Midnight"
-  ],
+  "home": "Aubry",
+  "away": "Belio Midnight",
   "mw": 10,
-  "ts": 0
+  "pos": 13
  },
  {
   "id": "mG8CptUJXHo",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AAS PADEL TEAM VS EXODIA MATCH WEEK 10",
   "views": 16000,
-  "teams": [
-   "AAS",
-   "Exodia"
-  ],
+  "home": "AAS",
+  "away": "Exodia",
   "mw": 10,
-  "ts": 0
+  "pos": 14
  },
  {
   "id": "WXCh0ai-cq0",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS ASC PADEL TEAM MATCH WEEK 10",
   "views": 10000,
-  "teams": [
-   "ASC",
-   "Aubry"
-  ],
+  "home": "Aubry",
+  "away": "ASC",
   "mw": 10,
-  "ts": 0
+  "pos": 15
  },
  {
   "id": "hnLMEsqxoNw",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS ROSIADE PADEL CLUB MATCH WEEK 10",
   "views": 33000,
-  "teams": [
-   "Aubry",
-   "Rosiade"
-  ],
+  "home": "Aubry",
+  "away": "Rosiade",
   "mw": 10,
-  "ts": 0
+  "pos": 16
  },
  {
   "id": "V-leZlUbjH4",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AAS PADEL TEAM VS BLACKSTEEL PADEL MATCH WEEK 10",
   "views": 13000,
-  "teams": [
-   "AAS",
-   "Blacksteel"
-  ],
+  "home": "AAS",
+  "away": "Blacksteel",
   "mw": 10,
-  "ts": 0
+  "pos": 17
  },
  {
   "id": "Qnt1zEXOPWA",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BELIO MIDNIGHT VS ONIC PADEL CLUB MATCH WEEK 9",
   "views": 7800,
-  "teams": [
-   "Belio Midnight",
-   "ONIC"
-  ],
+  "home": "Belio Midnight",
+  "away": "ONIC",
   "mw": 9,
-  "ts": 0
+  "pos": 18
  },
  {
   "id": "dXlNvrsCj9E",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS EXODIA MATCH WEEK 9",
   "views": 12000,
-  "teams": [
-   "ASC",
-   "Exodia"
-  ],
+  "home": "ASC",
+  "away": "Exodia",
   "mw": 9,
-  "ts": 0
+  "pos": 19
  },
  {
   "id": "mBKWSghaluU",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS AAS PADEL TEAM MATCH WEEK 9",
   "views": 12000,
-  "teams": [
-   "AAS",
-   "ASC"
-  ],
+  "home": "ASC",
+  "away": "AAS",
   "mw": 9,
-  "ts": 0
+  "pos": 20
  },
  {
   "id": "M5W6w1LiLrs",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BELIO MIDNIGHT VS ROSIADE PADEL CLUB MATCH WEEK 9",
   "views": 10000,
-  "teams": [
-   "Belio Midnight",
-   "Rosiade"
-  ],
+  "home": "Belio Midnight",
+  "away": "Rosiade",
   "mw": 9,
-  "ts": 0
+  "pos": 21
  },
  {
   "id": "aIv0Fe2YTCk",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BELIO MIDNIGHT VS YASIKA PADEL CLUB MATCH WEEK 9",
   "views": 13000,
-  "teams": [
-   "Belio Midnight",
-   "Yasika"
-  ],
+  "home": "Belio Midnight",
+  "away": "Yasika",
   "mw": 9,
-  "ts": 0
+  "pos": 22
  },
  {
   "id": "USbDbhrrr1E",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS AUBRY PADEL INDONESIA MATCH WEEK 9",
   "views": 13000,
-  "teams": [
-   "ASC",
-   "Aubry"
-  ],
+  "home": "ASC",
+  "away": "Aubry",
   "mw": 9,
-  "ts": 0
+  "pos": 23
  },
  {
   "id": "B316wW6NCX4",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ONIC PADEL VS AAS PADEL TEAM MATCH WEEK 8",
   "views": 12000,
-  "teams": [
-   "AAS",
-   "ONIC"
-  ],
+  "home": "ONIC",
+  "away": "AAS",
   "mw": 8,
-  "ts": 0
+  "pos": 24
  },
  {
   "id": "4JyEVwoEokY",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ROSIADE PADEL CLUB VS BLACKSTEEL PADEL MATCH WEEK 8",
   "views": 22000,
-  "teams": [
-   "Blacksteel",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "Blacksteel",
   "mw": 8,
-  "ts": 0
+  "pos": 25
  },
  {
   "id": "SRxef0rB850",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ONIC PADEL VS YASIKA PADEL CLUB  MATCH WEEK 8",
   "views": 9200,
-  "teams": [
-   "ONIC",
-   "Yasika"
-  ],
+  "home": "ONIC",
+  "away": "Yasika",
   "mw": 8,
-  "ts": 0
+  "pos": 26
  },
  {
   "id": "uoscjerSCYk",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ROSIADE PADEL CLUB VS AUBRY PADEL INDONESIA MATCH WEEK 8",
   "views": 31000,
-  "teams": [
-   "Aubry",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "Aubry",
   "mw": 8,
-  "ts": 0
+  "pos": 27
  },
  {
   "id": "L666quGbJlw",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ROSIADE PADEL CLUB VS ASC PADEL TEAM MATCH WEEK 8",
   "views": 15000,
-  "teams": [
-   "ASC",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "ASC",
   "mw": 8,
-  "ts": 0
+  "pos": 28
  },
  {
   "id": "mQhdLllI3-4",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ONIC PADEL VS EXODIA MATCH WEEK 8",
   "views": 6000,
-  "teams": [
-   "Exodia",
-   "ONIC"
-  ],
+  "home": "ONIC",
+  "away": "Exodia",
   "mw": 8,
-  "ts": 0
+  "pos": 29
  },
  {
   "id": "zuFiLEC7Swk",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BLACKSTEEL PADEL VS BELIO MIDNIGHT BORNEO MATCH WEEK 7",
   "views": 16000,
-  "teams": [
-   "Belio Midnight",
-   "Blacksteel"
-  ],
+  "home": "Blacksteel",
+  "away": "Belio Midnight",
   "mw": 7,
-  "ts": 0
+  "pos": 30
  },
  {
   "id": "e8BJ4r8Y82M",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AAS PADEL TEAM VS YASIKA PADEL CLUB MATCH WEEK 7",
   "views": 28000,
-  "teams": [
-   "AAS",
-   "Yasika"
-  ],
+  "home": "AAS",
+  "away": "Yasika",
   "mw": 7,
-  "ts": 0
+  "pos": 31
  },
  {
   "id": "tiu4ylZ-Hls",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BLACKSTEEL PADEL VS DEWA UNITED PADEL BANTEN MATCH WEEK 7",
   "views": 21000,
-  "teams": [
-   "Blacksteel",
-   "Dewa United"
-  ],
+  "home": "Blacksteel",
+  "away": "Dewa United",
   "mw": 7,
-  "ts": 0
+  "pos": 32
  },
  {
   "id": "aiW7-rGTrHc",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AAS PADEL TEAM VS ASC PADEL TEAM MATCH WEEK 7",
   "views": 25000,
-  "teams": [
-   "AAS",
-   "ASC"
-  ],
+  "home": "AAS",
+  "away": "ASC",
   "mw": 7,
-  "ts": 0
+  "pos": 33
  },
  {
   "id": "zUPuwgMmi7s",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BLACKSTEEL PADEL VS ONIC PADEL CLUB MATCH WEEK 7",
   "views": 14000,
-  "teams": [
-   "Blacksteel",
-   "ONIC"
-  ],
+  "home": "Blacksteel",
+  "away": "ONIC",
   "mw": 7,
-  "ts": 0
+  "pos": 34
  },
  {
   "id": "9DlZUHlmIh8",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AAS PADEL TEAM VS AUBRY PADEL INDONESIA MATCH WEEK 7",
   "views": 38000,
-  "teams": [
-   "AAS",
-   "Aubry"
-  ],
+  "home": "AAS",
+  "away": "Aubry",
   "mw": 7,
-  "ts": 0
+  "pos": 35
  },
  {
   "id": "EbYYe0kG4t4",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - EXODIA VS BELIO MIDNIGHT BORNEO MATCH WEEK 6",
   "views": 14000,
-  "teams": [
-   "Belio Midnight",
-   "Exodia"
-  ],
+  "home": "Exodia",
+  "away": "Belio Midnight",
   "mw": 6,
-  "ts": 0
+  "pos": 36
  },
  {
   "id": "5mzuvcBu7z0",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS YASIKA PADEL CLUB MATCH WEEK 6",
   "views": 30000,
-  "teams": [
-   "Dewa United",
-   "Yasika"
-  ],
+  "home": "Dewa United",
+  "away": "Yasika",
   "mw": 6,
-  "ts": 0
+  "pos": 37
  },
  {
   "id": "I8psGsZ9wmU",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - EXODIA VS AUBRY PADEL INDONESIA MATCH WEEK 6",
   "views": 10000,
-  "teams": [
-   "Aubry",
-   "Exodia"
-  ],
+  "home": "Exodia",
+  "away": "Aubry",
   "mw": 6,
-  "ts": 0
+  "pos": 38
  },
  {
   "id": "qQE8Xu7MgtE",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS ROSIADE PADEL CLUB MATCH WEEK 6",
   "views": 23000,
-  "teams": [
-   "Dewa United",
-   "Rosiade"
-  ],
+  "home": "Dewa United",
+  "away": "Rosiade",
   "mw": 6,
-  "ts": 0
+  "pos": 39
  },
  {
   "id": "vJ1MwZtyp5g",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - EXODIA VS BLACKSTEEL PADEL MATCH WEEK 6",
   "views": 10000,
-  "teams": [
-   "Blacksteel",
-   "Exodia"
-  ],
+  "home": "Exodia",
+  "away": "Blacksteel",
   "mw": 6,
-  "ts": 0
+  "pos": 40
  },
  {
   "id": "REjr7GTKA-Y",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS AAS PADEL TEAM MATCH WEEK 6",
   "views": 16000,
-  "teams": [
-   "AAS",
-   "Dewa United"
-  ],
+  "home": "Dewa United",
+  "away": "AAS",
   "mw": 6,
-  "ts": 0
+  "pos": 41
  },
  {
   "id": "dBCnSSn8h4g",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS ROSIADE PADEL CLUB MATCH WEEK 5",
   "views": 13000,
-  "teams": [
-   "ASC",
-   "Rosiade"
-  ],
+  "home": "ASC",
+  "away": "Rosiade",
   "mw": 5,
-  "ts": 0
+  "pos": 42
  },
  {
   "id": "4KGOggh2tqc",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS YASIKA PADEL CLUB MATCH WEEK 5",
   "views": 18000,
-  "teams": [
-   "Aubry",
-   "Yasika"
-  ],
+  "home": "Aubry",
+  "away": "Yasika",
   "mw": 5,
-  "ts": 0
+  "pos": 43
  },
  {
   "id": "XgcEzNBeQZU",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS EXODIA MATCH WEEK 5",
   "views": 15000,
-  "teams": [
-   "Aubry",
-   "Exodia"
-  ],
+  "home": "Aubry",
+  "away": "Exodia",
   "mw": 5,
-  "ts": 0
+  "pos": 44
  },
  {
   "id": "6xu7NrvOAko",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS BELIO MIDNIGHT BORNEO MATCH WEEK 5",
   "views": 12000,
-  "teams": [
-   "ASC",
-   "Belio Midnight"
-  ],
+  "home": "ASC",
+  "away": "Belio Midnight",
   "mw": 5,
-  "ts": 0
+  "pos": 45
  },
  {
   "id": "5vcQyRF167c",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS BLACKSTEEL PADEL CLUB MATCH WEEK 5",
   "views": 13000,
-  "teams": [
-   "ASC",
-   "Blacksteel"
-  ],
+  "home": "ASC",
+  "away": "Blacksteel",
   "mw": 5,
-  "ts": 0
+  "pos": 46
  },
  {
   "id": "XKSPkS3Hkik",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS DEWA UNITED PADEL BANTEN MATCH WEEK 5",
   "views": 12000,
-  "teams": [
-   "Aubry",
-   "Dewa United"
-  ],
+  "home": "Aubry",
+  "away": "Dewa United",
   "mw": 5,
-  "ts": 0
+  "pos": 47
  },
  {
   "id": "qkosFMxzCe4",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS DEWA UNITED PADEL BANTEN MATCH WEEK 3",
   "views": 16000,
-  "teams": [
-   "ASC",
-   "Dewa United"
-  ],
+  "home": "ASC",
+  "away": "Dewa United",
   "mw": 3,
-  "ts": 0
+  "pos": 48
  },
  {
   "id": "TyA6LOwiBgM",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BLACKSTEEL PADEL VS EXODIA MATCH WEEK 3",
   "views": 19000,
-  "teams": [
-   "Blacksteel",
-   "Exodia"
-  ],
+  "home": "Blacksteel",
+  "away": "Exodia",
   "mw": 3,
-  "ts": 0
+  "pos": 49
  },
  {
   "id": "vTDHm-ibBKA",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BLACKSTEEL PADEL VS ROSIADE PADEL CLUB MATCH WEEK 3",
   "views": 15000,
-  "teams": [
-   "Blacksteel",
-   "Rosiade"
-  ],
+  "home": "Blacksteel",
+  "away": "Rosiade",
   "mw": 3,
-  "ts": 0
+  "pos": 50
  },
  {
   "id": "3kzdbIrC0Zg",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS YASIKA PADEL CLUB MATCH WEEK 3",
   "views": 15000,
-  "teams": [
-   "ASC",
-   "Yasika"
-  ],
+  "home": "ASC",
+  "away": "Yasika",
   "mw": 3,
-  "ts": 0
+  "pos": 51
  },
  {
   "id": "GtI4W_HE8ak",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS ONIC PADEL MATCH WEEK 3",
   "views": 12000,
-  "teams": [
-   "ASC",
-   "ONIC"
-  ],
+  "home": "ASC",
+  "away": "ONIC",
   "mw": 3,
-  "ts": 0
+  "pos": 52
  },
  {
   "id": "RgLf7eC0ltc",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - BLACKSTEEL PADEL VS AAS PADEL TEAM MATCH WEEK 3",
   "views": 10000,
-  "teams": [
-   "AAS",
-   "Blacksteel"
-  ],
+  "home": "Blacksteel",
+  "away": "AAS",
   "mw": 3,
-  "ts": 0
+  "pos": 53
  },
  {
   "id": "_yu-czZtkjM",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS EXODIA MATCH WEEK 2",
   "views": 23000,
-  "teams": [
-   "Dewa United",
-   "Exodia"
-  ],
+  "home": "Dewa United",
+  "away": "Exodia",
   "mw": 2,
-  "ts": 0
+  "pos": 54
  },
  {
   "id": "9LW4dv34lBI",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ROSIADE PADEL CLUB VS ONIC PADEL MATCH WEEK 2",
   "views": 6700,
-  "teams": [
-   "ONIC",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "ONIC",
   "mw": 2,
-  "ts": 0
+  "pos": 55
  },
  {
   "id": "LN6ogMtrQxw",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ROSIADE PADEL CLUB VS YASIKA PADEL CLUB MATCH WEEK 2",
   "views": 30000,
-  "teams": [
-   "Rosiade",
-   "Yasika"
-  ],
+  "home": "Rosiade",
+  "away": "Yasika",
   "mw": 2,
-  "ts": 0
+  "pos": 56
  },
  {
   "id": "DZuwjG-feLQ",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS ASC PADEL TEAM MATCH WEEK 2",
   "views": 11000,
-  "teams": [
-   "ASC",
-   "Dewa United"
-  ],
+  "home": "Dewa United",
+  "away": "ASC",
   "mw": 2,
-  "ts": 0
+  "pos": 57
  },
  {
   "id": "EwjNS7yH-3I",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS BLACKSTEEL PADEL MATCH WEEK 2",
   "views": 11000,
-  "teams": [
-   "Blacksteel",
-   "Dewa United"
-  ],
+  "home": "Dewa United",
+  "away": "Blacksteel",
   "mw": 2,
-  "ts": 0
+  "pos": 58
  },
  {
   "id": "vgAUAi9RwPU",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ROSIADE PADEL CLUB VS BELIO MIDNIGHT BORNEO MATCH WEEK 2",
   "views": 21000,
-  "teams": [
-   "Belio Midnight",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "Belio Midnight",
   "mw": 2,
-  "ts": 0
+  "pos": 59
  },
  {
   "id": "LReutIxEnpc",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ONIC PADEL VS AUBRY PADEL INDONESIA TEAM MATCH WEEK 1",
   "views": 23000,
-  "teams": [
-   "Aubry",
-   "ONIC"
-  ],
+  "home": "ONIC",
+  "away": "Aubry",
   "mw": 1,
-  "ts": 0
+  "pos": 60
  },
  {
   "id": "C7odPTcokBg",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - YASIKA PADEL CLUB VS AAS PADEL TEAM MATCH WEEK 1",
   "views": 14000,
-  "teams": [
-   "AAS",
-   "Yasika"
-  ],
+  "home": "Yasika",
+  "away": "AAS",
   "mw": 1,
-  "ts": 0
+  "pos": 61
  },
  {
   "id": "vo2-K5rlb9A",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ONIC PADEL VS ASC PADEL TEAM MATCH WEEK 1",
   "views": 6500,
-  "teams": [
-   "ASC",
-   "ONIC"
-  ],
+  "home": "ONIC",
+  "away": "ASC",
   "mw": 1,
-  "ts": 0
+  "pos": 62
  },
  {
   "id": "oSYu6mgnwj8",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ONIC PADEL VS BLACKSTEEL JAKARTA MATCH WEEK 1",
   "views": 18000,
-  "teams": [
-   "Blacksteel",
-   "ONIC"
-  ],
+  "home": "ONIC",
+  "away": "Blacksteel",
   "mw": 1,
-  "ts": 0
+  "pos": 63
  },
  {
   "id": "K-06ro4tBv4",
   "channel": "GOERS",
   "title": "INDONESIAN PADEL LEAGUE 2026 - YASIKA PADEL VS ROSIADE PADEL BALI MATCH WEEK 1",
   "views": 3900,
-  "teams": [
-   "Rosiade",
-   "Yasika"
-  ],
+  "home": "Yasika",
+  "away": "Rosiade",
   "mw": 1,
-  "ts": 0
+  "pos": 64
  },
  {
   "id": "_1NUb6ekjSM",
   "channel": "PB Padel",
   "title": "Belio Midnight Borneo vs Dewa United Padel Banten - Indonesian Padel League 2026/2027",
   "views": 552,
-  "teams": [
-   "Belio Midnight",
-   "Dewa United"
-  ],
+  "home": "Belio Midnight",
+  "away": "Dewa United",
   "mw": null,
-  "ts": 0
+  "pos": 0
  },
  {
   "id": "JnsqJQKlil8",
   "channel": "PB Padel",
   "title": "Aubry Padel Indonesia vs AAS Padel Team - Indonesian Padel League 2026/2027",
   "views": 1300,
-  "teams": [
-   "AAS",
-   "Aubry"
-  ],
+  "home": "Aubry",
+  "away": "AAS",
   "mw": null,
-  "ts": 0
+  "pos": 1
  },
  {
   "id": "RL-djvB6JlI",
   "channel": "PB Padel",
   "title": "Belio Midnight Borneo vs Exodia - Indonesian Padel League 2026/2027",
   "views": 564,
-  "teams": [
-   "Belio Midnight",
-   "Exodia"
-  ],
+  "home": "Belio Midnight",
+  "away": "Exodia",
   "mw": null,
-  "ts": 0
+  "pos": 2
  },
  {
   "id": "47p9ob7mQFI",
   "channel": "PB Padel",
   "title": "Aubry Padel Indonesia vs Onic Padel - Indonesian Padel League 2026/2027",
-  "views": 839,
-  "teams": [
-   "Aubry",
-   "ONIC"
-  ],
+  "views": 838,
+  "home": "Aubry",
+  "away": "ONIC",
   "mw": null,
-  "ts": 0
+  "pos": 3
  },
  {
   "id": "CvjEJIV_vUA",
   "channel": "PB Padel",
   "title": "Belio Midnight Borneo vs ASC Padel Team - Indonesian Padel League 2026/2027",
   "views": 820,
-  "teams": [
-   "ASC",
-   "Belio Midnight"
-  ],
+  "home": "Belio Midnight",
+  "away": "ASC",
   "mw": null,
-  "ts": 0
+  "pos": 4
  },
  {
   "id": "pTop3dS6FeU",
   "channel": "PB Padel",
   "title": "Aubry Padel Indonesia vs Blacksteel Padel Club - Indonesian Padel League 2026/2027",
   "views": 2100,
-  "teams": [
-   "Aubry",
-   "Blacksteel"
-  ],
+  "home": "Aubry",
+  "away": "Blacksteel",
   "mw": null,
-  "ts": 0
+  "pos": 5
  },
  {
   "id": "6Yc7h-iUlQ4",
   "channel": "PB Padel",
   "title": "Exodia vs Rosiade Padel Club - Indonesian Padel League 2026/2027",
   "views": 1300,
-  "teams": [
-   "Exodia",
-   "Rosiade"
-  ],
+  "home": "Exodia",
+  "away": "Rosiade",
   "mw": null,
-  "ts": 0
+  "pos": 6
  },
  {
   "id": "7vMTJNq3_00",
   "channel": "PB Padel",
   "title": "Dewa United Padel Banten vs Belio Midnight Borneo - Indonesian Padel League 2026/2027",
   "views": 913,
-  "teams": [
-   "Belio Midnight",
-   "Dewa United"
-  ],
+  "home": "Dewa United",
+  "away": "Belio Midnight",
   "mw": null,
-  "ts": 0
+  "pos": 7
  },
  {
   "id": "co-wjVZEz_w",
   "channel": "PB Padel",
   "title": "Dewa United Padel Banten vs Onic Padel - Indonesian Padel League 2026/2027",
   "views": 1200,
-  "teams": [
-   "Dewa United",
-   "ONIC"
-  ],
+  "home": "Dewa United",
+  "away": "ONIC",
   "mw": null,
-  "ts": 0
+  "pos": 8
  },
  {
   "id": "ORx6PPOOwSE",
   "channel": "PB Padel",
   "title": "Exodia vs AAS Padel Team - Indonesian Padel League 2026/2027",
   "views": 691,
-  "teams": [
-   "AAS",
-   "Exodia"
-  ],
+  "home": "Exodia",
+  "away": "AAS",
   "mw": null,
-  "ts": 0
+  "pos": 9
  },
  {
   "id": "U8rJ9JF0w5E",
   "channel": "PB Padel",
   "title": "Aubry Padel Indonesia vs Belio Midnight Borneo - Indonesian Padel League 2026/2027",
   "views": 1200,
-  "teams": [
-   "Aubry",
-   "Belio Midnight"
-  ],
+  "home": "Aubry",
+  "away": "Belio Midnight",
   "mw": null,
-  "ts": 0
+  "pos": 10
  },
  {
   "id": "F71CQ4kTh10",
   "channel": "PB Padel",
   "title": "AAS Padel Team vs Exodia - Indonesian Padel League 2026/2027",
   "views": 1400,
-  "teams": [
-   "AAS",
-   "Exodia"
-  ],
+  "home": "AAS",
+  "away": "Exodia",
   "mw": null,
-  "ts": 0
+  "pos": 11
  },
  {
   "id": "ZVZAInJddrk",
   "channel": "PB Padel",
   "title": "Aubry Padel Indonesia vs ASC Padel Team - Indonesian Padel League 2026/2027",
   "views": 1600,
-  "teams": [
-   "ASC",
-   "Aubry"
-  ],
+  "home": "Aubry",
+  "away": "ASC",
   "mw": null,
-  "ts": 0
+  "pos": 12
  },
  {
   "id": "MDnwUooZ1z4",
   "channel": "PB Padel",
   "title": "Aubry Padel Indonesia vs Rosiade Padel Club - Indonesian Padel League 2026/2027",
   "views": 3200,
-  "teams": [
-   "Aubry",
-   "Rosiade"
-  ],
+  "home": "Aubry",
+  "away": "Rosiade",
   "mw": null,
-  "ts": 0
+  "pos": 13
  },
  {
   "id": "-lOAEAbn_eU",
   "channel": "PB Padel",
   "title": "AAS Padel Team vs Blacksteel Padel - Indonesian Padel League 2026/2027",
   "views": 2100,
-  "teams": [
-   "AAS",
-   "Blacksteel"
-  ],
+  "home": "AAS",
+  "away": "Blacksteel",
   "mw": null,
-  "ts": 0
+  "pos": 14
  },
  {
   "id": "VnfMekabMD0",
   "channel": "PB Padel",
   "title": "ASC Padel Team vs Exodia - Indonesian Padel League 2026/2027",
   "views": 1200,
-  "teams": [
-   "ASC",
-   "Exodia"
-  ],
+  "home": "ASC",
+  "away": "Exodia",
   "mw": null,
-  "ts": 0
+  "pos": 15
  },
  {
   "id": "LKN3ujR9vB8",
   "channel": "PB Padel",
   "title": "Belio Midnight Borneo vs Onic Padel - Indonesian Padel League 2026/2027",
   "views": 996,
-  "teams": [
-   "Belio Midnight",
-   "ONIC"
-  ],
+  "home": "Belio Midnight",
+  "away": "ONIC",
   "mw": null,
-  "ts": 0
+  "pos": 16
  },
  {
   "id": "sh4GDqcDPPw",
   "channel": "PB Padel",
   "title": "ASC Padel Team vs AAS Padel Team - Indonesian Padel League 2026/2027",
   "views": 1500,
-  "teams": [
-   "AAS",
-   "ASC"
-  ],
+  "home": "ASC",
+  "away": "AAS",
   "mw": null,
-  "ts": 0
+  "pos": 17
  },
  {
   "id": "1dYVSxOK1qQ",
   "channel": "PB Padel",
   "title": "Belio Midnight Lampung vs Rosiade Padel Club - Indonesian Padel League 2026/2027",
   "views": 999,
-  "teams": [
-   "Belio Midnight",
-   "Rosiade"
-  ],
+  "home": "Belio Midnight",
+  "away": "Rosiade",
   "mw": null,
-  "ts": 0
+  "pos": 18
  },
  {
   "id": "uilrsUSoMXo",
   "channel": "PB Padel",
   "title": "Belio Midnight Borneo vs Yasika Padel Club - Indonesian Padel League 2026/2027",
   "views": 1500,
-  "teams": [
-   "Belio Midnight",
-   "Yasika"
-  ],
+  "home": "Belio Midnight",
+  "away": "Yasika",
   "mw": null,
-  "ts": 0
+  "pos": 19
  },
  {
   "id": "50iLDK_bP0o",
   "channel": "PB Padel",
   "title": "ASC Padel Team vs Aubry Padel Indonesia - Indonesian Padel League 2026/2027",
   "views": 1500,
-  "teams": [
-   "ASC",
-   "Aubry"
-  ],
+  "home": "ASC",
+  "away": "Aubry",
   "mw": null,
-  "ts": 0
+  "pos": 20
  },
  {
   "id": "mUiFFpTaBnE",
   "channel": "PB Padel",
   "title": "Rosiade Padel Club vs Blacksteel Padel Club - Indonesian Padel League 2026/2027",
   "views": 1500,
-  "teams": [
-   "Blacksteel",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "Blacksteel",
   "mw": null,
-  "ts": 0
+  "pos": 21
  },
  {
   "id": "rLueF5rcEgo",
   "channel": "PB Padel",
   "title": "Onic Padel vs AAS Padel Team - Indonesian Padel League 2026/2027",
   "views": 1500,
-  "teams": [
-   "AAS",
-   "ONIC"
-  ],
+  "home": "ONIC",
+  "away": "AAS",
   "mw": null,
-  "ts": 0
+  "pos": 22
  },
  {
   "id": "Lk0ddV2x2Ww",
   "channel": "PB Padel",
   "title": "Onic Padel vs Yasika Padel Club - Indonesian Padel League 2026/2027",
   "views": 1400,
-  "teams": [
-   "ONIC",
-   "Yasika"
-  ],
+  "home": "ONIC",
+  "away": "Yasika",
   "mw": null,
-  "ts": 0
+  "pos": 23
  },
  {
   "id": "IHYGaKuK0vE",
   "channel": "PB Padel",
   "title": "Rosiade Padel Club vs Aubry Padel Indonesia - Indonesian Padel League 2026/2027",
   "views": 2500,
-  "teams": [
-   "Aubry",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "Aubry",
   "mw": null,
-  "ts": 0
+  "pos": 24
  },
  {
   "id": "5vs-oKxryS4",
   "channel": "PB Padel",
   "title": "Onic Padel vs Exodia - Indonesian Padel League 2026/2027",
   "views": 784,
-  "teams": [
-   "Exodia",
-   "ONIC"
-  ],
+  "home": "ONIC",
+  "away": "Exodia",
   "mw": null,
-  "ts": 0
+  "pos": 25
  },
  {
   "id": "0dG-SyXfH5Q",
   "channel": "PB Padel",
   "title": "Rosiade Padel Club vs ASC Padel Team - Indonesian Padel League 2026/2027",
   "views": 1900,
-  "teams": [
-   "ASC",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "ASC",
   "mw": null,
-  "ts": 0
+  "pos": 26
  },
  {
   "id": "P4cUbA5tlPI",
   "channel": "PB Padel",
   "title": "Blacksteel Padel Club vs Belio Midnight Borneo - Indonesian Padel League 2026/2027",
   "views": 1800,
-  "teams": [
-   "Belio Midnight",
-   "Blacksteel"
-  ],
+  "home": "Blacksteel",
+  "away": "Belio Midnight",
   "mw": null,
-  "ts": 0
+  "pos": 45
  },
  {
   "id": "jWJ730gHoLg",
   "channel": "PB Padel",
   "title": "AAS Padel Team vs Yasika Padel Club - Indonesian Padel League 2026/2027",
   "views": 2600,
-  "teams": [
-   "AAS",
-   "Yasika"
-  ],
+  "home": "AAS",
+  "away": "Yasika",
   "mw": null,
-  "ts": 0
+  "pos": 46
  },
  {
   "id": "4KP16Fc5asQ",
   "channel": "PB Padel",
   "title": "Blacksteel Padel Club vs Dewa United Padel Banten - Indonesian Padel League 2026/2027",
   "views": 1800,
-  "teams": [
-   "Blacksteel",
-   "Dewa United"
-  ],
+  "home": "Blacksteel",
+  "away": "Dewa United",
   "mw": null,
-  "ts": 0
+  "pos": 47
  },
  {
   "id": "13czj_kXal8",
   "channel": "PB Padel",
   "title": "AAS Padel Team vs ASC Padel Team - Indonesian Padel League 2026/2027",
   "views": 1500,
-  "teams": [
-   "AAS",
-   "ASC"
-  ],
+  "home": "AAS",
+  "away": "ASC",
   "mw": null,
-  "ts": 0
+  "pos": 48
  },
  {
   "id": "2mcRVdGhEKs",
   "channel": "PB Padel",
   "title": "Blacksteel Padel Club vs Onic Padel - Indonesian Padel League 2026/2027",
   "views": 1900,
-  "teams": [
-   "Blacksteel",
-   "ONIC"
-  ],
+  "home": "Blacksteel",
+  "away": "ONIC",
   "mw": null,
-  "ts": 0
+  "pos": 49
  },
  {
   "id": "ThAjM3E6dis",
   "channel": "PB Padel",
   "title": "AAS Padel Team vs Aubry Padel Indonesia - Indonesian Padel League 2026/2027",
   "views": 4800,
-  "teams": [
-   "AAS",
-   "Aubry"
-  ],
+  "home": "AAS",
+  "away": "Aubry",
   "mw": null,
-  "ts": 0
+  "pos": 50
  },
  {
   "id": "Ny39luMQUII",
   "channel": "PB Padel",
   "title": "Dewa United Padel Banten vs Yasika Padel Club - Indonesian Padel League 2026/2027",
   "views": 3600,
-  "teams": [
-   "Dewa United",
-   "Yasika"
-  ],
+  "home": "Dewa United",
+  "away": "Yasika",
   "mw": null,
-  "ts": 0
+  "pos": 71
  },
  {
   "id": "4dZU3x2Zh7E",
   "channel": "PB Padel",
   "title": "Exodia vs Belio Midnight Borneo - Indonesian Padel League 2026/2027",
   "views": 1600,
-  "teams": [
-   "Belio Midnight",
-   "Exodia"
-  ],
+  "home": "Exodia",
+  "away": "Belio Midnight",
   "mw": null,
-  "ts": 0
+  "pos": 72
  },
  {
   "id": "Blul9iwa_m0",
   "channel": "PB Padel",
   "title": "Dewa United Padel Banten vs Rosiade Padel Club - Indonesian Padel League 2026/2027",
   "views": 3000,
-  "teams": [
-   "Dewa United",
-   "Rosiade"
-  ],
+  "home": "Dewa United",
+  "away": "Rosiade",
   "mw": null,
-  "ts": 0
+  "pos": 73
  },
  {
   "id": "wyvW6kSrUvI",
   "channel": "PB Padel",
   "title": "Exodia vs Aubry Padel Indonesia - Indonesian Padel League 2026/2027",
   "views": 1100,
-  "teams": [
-   "Aubry",
-   "Exodia"
-  ],
+  "home": "Exodia",
+  "away": "Aubry",
   "mw": null,
-  "ts": 0
+  "pos": 74
  },
  {
   "id": "dKw_SqZ_QzQ",
   "channel": "PB Padel",
   "title": "Exodia vs Blacksteel Padel Club - Indonesian Padel League 2026/2027",
   "views": 1400,
-  "teams": [
-   "Blacksteel",
-   "Exodia"
-  ],
+  "home": "Exodia",
+  "away": "Blacksteel",
   "mw": null,
-  "ts": 0
+  "pos": 76
  },
  {
   "id": "G2A-mOhC2qc",
   "channel": "PB Padel",
   "title": "Dewa United Padel Banten vs AAS Padel Team - Indonesian Padel League 2026/2027",
   "views": 2200,
-  "teams": [
-   "AAS",
-   "Dewa United"
-  ],
+  "home": "Dewa United",
+  "away": "AAS",
   "mw": null,
-  "ts": 0
+  "pos": 78
  },
  {
   "id": "0yk6HHEVp10",
   "channel": "PB Padel",
   "title": "ASC Padel Team vs Rosiade Padel Club - Indonesian Padel League 2026/2027",
   "views": 1700,
-  "teams": [
-   "ASC",
-   "Rosiade"
-  ],
+  "home": "ASC",
+  "away": "Rosiade",
   "mw": null,
-  "ts": 0
+  "pos": 97
  },
  {
   "id": "ldxpraWyOGY",
   "channel": "PB Padel",
   "title": "Aubry Padel Indonesia vs Yasika Padel Club - Indonesian Padel League 2026/2027",
   "views": 4500,
-  "teams": [
-   "Aubry",
-   "Yasika"
-  ],
+  "home": "Aubry",
+  "away": "Yasika",
   "mw": null,
-  "ts": 0
+  "pos": 99
  },
  {
   "id": "Y_vlFUmhNwI",
   "channel": "PB Padel",
   "title": "ASC Padel Team vs Belio Midnight Borneo - Indonesian Padel League 2026/2027",
   "views": 1100,
-  "teams": [
-   "ASC",
-   "Belio Midnight"
-  ],
+  "home": "ASC",
+  "away": "Belio Midnight",
   "mw": null,
-  "ts": 0
+  "pos": 106
  },
  {
   "id": "WNO2G0nSYY4",
   "channel": "PB Padel",
   "title": "Aubry Padel Indonesia vs Exodia - Indonesian Padel League 2026/2027",
   "views": 1200,
-  "teams": [
-   "Aubry",
-   "Exodia"
-  ],
+  "home": "Aubry",
+  "away": "Exodia",
   "mw": null,
-  "ts": 0
+  "pos": 107
  },
  {
   "id": "WgPpTH1Y350",
   "channel": "PB Padel",
   "title": "ASC Padel Team vs Blacksteel Padel - Indonesian Padel League 2026/2027",
   "views": 1700,
-  "teams": [
-   "ASC",
-   "Blacksteel"
-  ],
+  "home": "ASC",
+  "away": "Blacksteel",
   "mw": null,
-  "ts": 0
+  "pos": 113
  },
  {
   "id": "tIHnQd8d3Yw",
   "channel": "PB Padel",
   "title": "Aubry Padel Indonesia vs Dewa United Padel Banten - Indonesian Padel League 2026/2027",
   "views": 3400,
-  "teams": [
-   "Aubry",
-   "Dewa United"
-  ],
+  "home": "Aubry",
+  "away": "Dewa United",
   "mw": null,
-  "ts": 0
+  "pos": 114
  },
  {
   "id": "fUQsaF3lIkE",
   "channel": "PB Padel",
   "title": "ASC Padel Team vs Dewa Padel United Banten - Indonesian Padel League 2026/2027",
   "views": 4600,
-  "teams": [
-   "ASC",
-   "Dewa United"
-  ],
+  "home": "ASC",
+  "away": "Dewa United",
   "mw": null,
-  "ts": 0
+  "pos": 130
  },
  {
   "id": "p7Zyhw38Ows",
   "channel": "PB Padel",
   "title": "Blacksteel Padel vs Exodia - Indonesian Padel League 2026/2027",
   "views": 3100,
-  "teams": [
-   "Blacksteel",
-   "Exodia"
-  ],
+  "home": "Blacksteel",
+  "away": "Exodia",
   "mw": null,
-  "ts": 0
+  "pos": 131
  },
  {
   "id": "oUMq-sLL7cs",
   "channel": "PB Padel",
   "title": "Blacksteel Padel vs Rosiade Padel Club - Indonesian Padel League 2026/2027",
   "views": 5300,
-  "teams": [
-   "Blacksteel",
-   "Rosiade"
-  ],
+  "home": "Blacksteel",
+  "away": "Rosiade",
   "mw": null,
-  "ts": 0
+  "pos": 132
  },
  {
   "id": "z9tUET9OTpk",
   "channel": "PB Padel",
   "title": "ASC Padel Team vs Yasika Padel Club - Indonesian Padel League 2026/2027",
   "views": 4500,
-  "teams": [
-   "ASC",
-   "Yasika"
-  ],
+  "home": "ASC",
+  "away": "Yasika",
   "mw": null,
-  "ts": 0
+  "pos": 133
  },
  {
   "id": "13B2J69oLiY",
   "channel": "PB Padel",
   "title": "Blacksteel Padel vs AAS Padel Club - Indonesian Padel League 2026/2027",
-  "views": 8500,
-  "teams": [
-   "AAS",
-   "Blacksteel"
-  ],
+  "views": 8400,
+  "home": "Blacksteel",
+  "away": "AAS",
   "mw": null,
-  "ts": 0
+  "pos": 134
  },
  {
   "id": "ftIuu3MVu-M",
   "channel": "PB Padel",
   "title": "ASC Padel Team vs Onic Padel - Indonesian Padel League 2026/2027",
   "views": 3000,
-  "teams": [
-   "ASC",
-   "ONIC"
-  ],
+  "home": "ASC",
+  "away": "ONIC",
   "mw": null,
-  "ts": 0
+  "pos": 135
  },
  {
   "id": "QAx3nmaXiNo",
   "channel": "PB Padel",
   "title": "Dewa United Padel Banten vs Exodia - Indonesian Padel League 2026/2027",
   "views": 3700,
-  "teams": [
-   "Dewa United",
-   "Exodia"
-  ],
+  "home": "Dewa United",
+  "away": "Exodia",
   "mw": null,
-  "ts": 0
+  "pos": 159
  },
  {
   "id": "rCN6LxWEPEQ",
   "channel": "PB Padel",
   "title": "Rosiade Padel Club vs Onic Padel - Indonesian Padel League 2026/2027",
   "views": 3600,
-  "teams": [
-   "ONIC",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "ONIC",
   "mw": null,
-  "ts": 0
+  "pos": 160
  },
  {
   "id": "cAs2PxPJ6Xg",
   "channel": "PB Padel",
   "title": "Dewa United Padel Banten vs ASC Padel Team - Indonesian Padel League 2026/2027",
   "views": 4300,
-  "teams": [
-   "ASC",
-   "Dewa United"
-  ],
+  "home": "Dewa United",
+  "away": "ASC",
   "mw": null,
-  "ts": 0
+  "pos": 161
  },
  {
   "id": "n0NVdfDbdDQ",
   "channel": "PB Padel",
   "title": "Rosiade Padel Club vs Yasika Padel Club - Indonesian Padel League 2026/2027",
   "views": 6700,
-  "teams": [
-   "Rosiade",
-   "Yasika"
-  ],
+  "home": "Rosiade",
+  "away": "Yasika",
   "mw": null,
-  "ts": 0
+  "pos": 163
  },
  {
   "id": "9aT28GZpJ_I",
   "channel": "PB Padel",
   "title": "Rosiade Padel Club vs Belio Midnight Borneo - Indonesian Padel League 2026/2027",
   "views": 7400,
-  "teams": [
-   "Belio Midnight",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "Belio Midnight",
   "mw": null,
-  "ts": 0
+  "pos": 174
  },
  {
   "id": "EyxIljs74rc",
   "channel": "PB Padel",
   "title": "Dewa United Padel Banten vs Blacksteel Padel - Indonesian Padel League 2026/2027",
   "views": 8100,
-  "teams": [
-   "Blacksteel",
-   "Dewa United"
-  ],
+  "home": "Dewa United",
+  "away": "Blacksteel",
   "mw": null,
-  "ts": 0
+  "pos": 175
  },
  {
   "id": "IsdYg8-UcjI",
   "channel": "PB Padel",
   "title": "Yasika Padel Club vs AAS Padel Team - Indonesian Padel League 2026/2027",
   "views": 19000,
-  "teams": [
-   "AAS",
-   "Yasika"
-  ],
+  "home": "Yasika",
+  "away": "AAS",
   "mw": null,
-  "ts": 0
+  "pos": 190
  },
  {
   "id": "jihyVGAYe6s",
   "channel": "PB Padel",
   "title": "Onic Padel vs Aubry Padel Indonesia - Indonesian Padel League 2026/2027",
   "views": 12000,
-  "teams": [
-   "Aubry",
-   "ONIC"
-  ],
+  "home": "ONIC",
+  "away": "Aubry",
   "mw": null,
-  "ts": 0
+  "pos": 191
  },
  {
   "id": "k0c6L6RGPb4",
   "channel": "PB Padel",
   "title": "Onic Padel vs Aubry Padel Indonesia - Indonesian Padel League 2026/2027",
   "views": 1000,
-  "teams": [
-   "Aubry",
-   "ONIC"
-  ],
+  "home": "ONIC",
+  "away": "Aubry",
   "mw": null,
-  "ts": 0
+  "pos": 192
  },
  {
   "id": "KUVnBDdntUQ",
   "channel": "PB Padel",
   "title": "Onic Padel vs ASC Padel Team - Indonesian Padel League 2026/2027",
   "views": 9500,
-  "teams": [
-   "ASC",
-   "ONIC"
-  ],
+  "home": "ONIC",
+  "away": "ASC",
   "mw": null,
-  "ts": 0
+  "pos": 193
  },
  {
   "id": "Z54xMLhfoOI",
   "channel": "PB Padel",
   "title": "Yasika Padel Club vs Dewa United Padel Banten - Indonesian Padel League 2026/2027",
   "views": 21000,
-  "teams": [
-   "Dewa United",
-   "Yasika"
-  ],
+  "home": "Yasika",
+  "away": "Dewa United",
   "mw": null,
-  "ts": 0
+  "pos": 194
  },
  {
   "id": "R8SU5PW2NNA",
   "channel": "PB Padel",
   "title": "Yasika Padel Club VS Rosiade Padel Club - Indonesian Padel League 2026/2027",
   "views": 22000,
-  "teams": [
-   "Rosiade",
-   "Yasika"
-  ],
+  "home": "Yasika",
+  "away": "Rosiade",
   "mw": null,
-  "ts": 0
+  "pos": 195
  },
  {
   "id": "80wgVWvMnf0",
   "channel": "PB Padel",
   "title": "Onic Padel VS Blacksteel Padel - Indonesian Padel League 2026/2027",
   "views": 12000,
-  "teams": [
-   "Blacksteel",
-   "ONIC"
-  ],
+  "home": "ONIC",
+  "away": "Blacksteel",
   "mw": null,
-  "ts": 0
+  "pos": 196
  },
  {
   "id": "Ys4SiS1l-IU",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - BELIO MIDNIGHT BORNEO VS DEWA UNITED PADEL BANTEN",
   "views": 57,
-  "teams": [
-   "Belio Midnight",
-   "Dewa United"
-  ],
+  "home": "Belio Midnight",
+  "away": "Dewa United",
   "mw": null,
-  "ts": 0
+  "pos": 0
  },
  {
   "id": "2le06Tt-HNo",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS AAS PADEL TEAM",
   "views": 60,
-  "teams": [
-   "AAS",
-   "Aubry"
-  ],
+  "home": "Aubry",
+  "away": "AAS",
   "mw": null,
-  "ts": 0
+  "pos": 1
  },
  {
   "id": "P3PKv9mPUfY",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - BELIO MIDNIGHT BORNEO VS EXODIA",
   "views": 52,
-  "teams": [
-   "Belio Midnight",
-   "Exodia"
-  ],
+  "home": "Belio Midnight",
+  "away": "Exodia",
   "mw": null,
-  "ts": 0
+  "pos": 2
  },
  {
   "id": "L-bZDp0XZyE",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS ONIC PADEL",
   "views": 76,
-  "teams": [
-   "Aubry",
-   "ONIC"
-  ],
+  "home": "Aubry",
+  "away": "ONIC",
   "mw": null,
-  "ts": 0
+  "pos": 3
  },
  {
   "id": "GcvZzZnotI0",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - BELIO MIDNIGHT BORNEO VS ASC PADEL TEAM",
   "views": 104,
-  "teams": [
-   "ASC",
-   "Belio Midnight"
-  ],
+  "home": "Belio Midnight",
+  "away": "ASC",
   "mw": null,
-  "ts": 0
+  "pos": 4
  },
  {
   "id": "rpF7jGsQKNc",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS BLACKSTEEL PADEL CLUB",
   "views": 205,
-  "teams": [
-   "Aubry",
-   "Blacksteel"
-  ],
+  "home": "Aubry",
+  "away": "Blacksteel",
   "mw": null,
-  "ts": 0
+  "pos": 5
  },
  {
   "id": "51qbC6OHa7I",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - EXODIA VS YASIKA PADEL CLUB",
   "views": 181,
-  "teams": [
-   "Exodia",
-   "Yasika"
-  ],
+  "home": "Exodia",
+  "away": "Yasika",
   "mw": null,
-  "ts": 0
+  "pos": 6
  },
  {
   "id": "cKHnKCyrdbM",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS AUBRY PADEL INDONESIA",
   "views": 290,
-  "teams": [
-   "Aubry",
-   "Dewa United"
-  ],
+  "home": "Dewa United",
+  "away": "Aubry",
   "mw": null,
-  "ts": 0
+  "pos": 7
  },
  {
   "id": "2icjcqlDpvs",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - EXODIA VS ROSIADE PADEL CLUB",
   "views": 95,
-  "teams": [
-   "Exodia",
-   "Rosiade"
-  ],
+  "home": "Exodia",
+  "away": "Rosiade",
   "mw": null,
-  "ts": 0
+  "pos": 8
  },
  {
   "id": "X_mPvDB1Qw4",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS BELIO MIDNIGHT BORNEO",
   "views": 50,
-  "teams": [
-   "Belio Midnight",
-   "Dewa United"
-  ],
+  "home": "Dewa United",
+  "away": "Belio Midnight",
   "mw": null,
-  "ts": 0
+  "pos": 9
  },
  {
   "id": "mizdErzrpB0",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS ONIC PADEL",
   "views": 117,
-  "teams": [
-   "Dewa United",
-   "ONIC"
-  ],
+  "home": "Dewa United",
+  "away": "ONIC",
   "mw": null,
-  "ts": 0
+  "pos": 10
  },
  {
   "id": "_q-cpLBRp7I",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - EXODIA VS AAS PADEL TEAM",
   "views": 64,
-  "teams": [
-   "AAS",
-   "Exodia"
-  ],
+  "home": "Exodia",
+  "away": "AAS",
   "mw": null,
-  "ts": 0
+  "pos": 11
  },
  {
   "id": "DTFdqQQfyx0",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - AAS PADEL TEAM VS ONIC PADEL",
   "views": 231,
-  "teams": [
-   "AAS",
-   "ONIC"
-  ],
+  "home": "AAS",
+  "away": "ONIC",
   "mw": null,
-  "ts": 0
+  "pos": 12
  },
  {
   "id": "q2tOOFPhIv8",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS BELIO MIDNINGHT BORNEO",
   "views": 161,
-  "teams": [
-   "Aubry",
-   "Belio Midnight"
-  ],
+  "home": "Aubry",
+  "away": "Belio Midnight",
   "mw": null,
-  "ts": 0
+  "pos": 13
  },
  {
   "id": "rauF9OLa0Js",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - AAS PADEL TEAM VS EXODIA",
   "views": 45,
-  "teams": [
-   "AAS",
-   "Exodia"
-  ],
+  "home": "AAS",
+  "away": "Exodia",
   "mw": null,
-  "ts": 0
+  "pos": 14
  },
  {
   "id": "kPcWtIt2SlY",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS ASC PADEL TEAM",
   "views": 162,
-  "teams": [
-   "ASC",
-   "Aubry"
-  ],
+  "home": "Aubry",
+  "away": "ASC",
   "mw": null,
-  "ts": 0
+  "pos": 15
  },
  {
   "id": "F5but8OFIhU",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS ROSIADE PADEL CLUB",
   "views": 436,
-  "teams": [
-   "Aubry",
-   "Rosiade"
-  ],
+  "home": "Aubry",
+  "away": "Rosiade",
   "mw": null,
-  "ts": 0
+  "pos": 16
  },
  {
   "id": "GOqcIHGswZE",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - AAS PADEL TEAM VS BLACKSTEEL PADEL CLUB",
   "views": 128,
-  "teams": [
-   "AAS",
-   "Blacksteel"
-  ],
+  "home": "AAS",
+  "away": "Blacksteel",
   "mw": null,
-  "ts": 0
+  "pos": 17
  },
  {
   "id": "8sG_I-MXTYA",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - ASC PADEL TEAM VS EXODIA",
   "views": 272,
-  "teams": [
-   "ASC",
-   "Exodia"
-  ],
+  "home": "ASC",
+  "away": "Exodia",
   "mw": null,
-  "ts": 0
+  "pos": 18
  },
  {
   "id": "STksJ9yDtA0",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - BELIO MIDNIGHT BORNEO VS ONIC PADEL",
   "views": 116,
-  "teams": [
-   "Belio Midnight",
-   "ONIC"
-  ],
+  "home": "Belio Midnight",
+  "away": "ONIC",
   "mw": null,
-  "ts": 0
+  "pos": 19
  },
  {
   "id": "M4LWekWO_zc",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - ASC PADEL TEAM VS AAS PADEL TEAM",
   "views": 250,
-  "teams": [
-   "AAS",
-   "ASC"
-  ],
+  "home": "ASC",
+  "away": "AAS",
   "mw": null,
-  "ts": 0
+  "pos": 20
  },
  {
   "id": "nVQLj9UT9CY",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - BELIO MIDNIGHT BORNEO VS ROSIADE PADEL CLUB",
   "views": 344,
-  "teams": [
-   "Belio Midnight",
-   "Rosiade"
-  ],
+  "home": "Belio Midnight",
+  "away": "Rosiade",
   "mw": null,
-  "ts": 0
+  "pos": 21
  },
  {
   "id": "PnTUBRjVreY",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - BELIO MIDNIGHT BORNEO VS YASIKA PADEL CLUB",
   "views": 373,
-  "teams": [
-   "Belio Midnight",
-   "Yasika"
-  ],
+  "home": "Belio Midnight",
+  "away": "Yasika",
   "mw": null,
-  "ts": 0
+  "pos": 22
  },
  {
   "id": "iTe1tX4Jpfw",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - ASC PADEL TEAM VS AUBRY PADEL INDONESIA",
   "views": 317,
-  "teams": [
-   "ASC",
-   "Aubry"
-  ],
+  "home": "ASC",
+  "away": "Aubry",
   "mw": null,
-  "ts": 0
+  "pos": 23
  },
  {
   "id": "3hqsLyYqbPM",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - ROSIADE PADEL CLUB VS BLACKSTEEL PADEL CLUB",
   "views": 157,
-  "teams": [
-   "Blacksteel",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "Blacksteel",
   "mw": null,
-  "ts": 0
+  "pos": 24
  },
  {
   "id": "Nlp6eKTnKBs",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - ONIC PADEL VS AAS PADEL TEAM",
   "views": 142,
-  "teams": [
-   "AAS",
-   "ONIC"
-  ],
+  "home": "ONIC",
+  "away": "AAS",
   "mw": null,
-  "ts": 0
+  "pos": 25
  },
  {
   "id": "SLDSOpXWaXw",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - ROSIADE PADEL CLUB VS AUBRY PADEL INDONESIA",
   "views": 184,
-  "teams": [
-   "Aubry",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "Aubry",
   "mw": null,
-  "ts": 0
+  "pos": 26
  },
  {
   "id": "tZUBlDQmMgg",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - ONIC PADEL VS YASIKA PADEL CLUB",
   "views": 174,
-  "teams": [
-   "ONIC",
-   "Yasika"
-  ],
+  "home": "ONIC",
+  "away": "Yasika",
   "mw": null,
-  "ts": 0
+  "pos": 27
  },
  {
   "id": "CIDLZJ_8TLE",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - ROSIADE PADEL CLUB VS ASC PADEL TEAM",
   "views": 220,
-  "teams": [
-   "ASC",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "ASC",
   "mw": null,
-  "ts": 0
+  "pos": 28
  },
  {
   "id": "KDfIO2YxzEg",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - ONIC PADEL VS EXODIA",
   "views": 168,
-  "teams": [
-   "Exodia",
-   "ONIC"
-  ],
+  "home": "ONIC",
+  "away": "Exodia",
   "mw": null,
-  "ts": 0
+  "pos": 29
  },
  {
   "id": "Y06aXc8Fm6U",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - BLACKSTEEL PADEL CLUB VS BELIO MIDNIGHT BORNEO",
   "views": 207,
-  "teams": [
-   "Belio Midnight",
-   "Blacksteel"
-  ],
+  "home": "Blacksteel",
+  "away": "Belio Midnight",
   "mw": null,
-  "ts": 0
+  "pos": 30
  },
  {
   "id": "v-EY4cOkV74",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - AAS PADEL TEAM VS YASIKA PADEL CLUB",
   "views": 194,
-  "teams": [
-   "AAS",
-   "Yasika"
-  ],
+  "home": "AAS",
+  "away": "Yasika",
   "mw": null,
-  "ts": 0
+  "pos": 31
  },
  {
   "id": "hdFnC-pGwS4",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - BLACKSTEEL PADEL CLUB VS DEWA UNITED PADEL BANTEN",
   "views": 169,
-  "teams": [
-   "Blacksteel",
-   "Dewa United"
-  ],
+  "home": "Blacksteel",
+  "away": "Dewa United",
   "mw": null,
-  "ts": 0
+  "pos": 32
  },
  {
   "id": "MzXoHrr-CoA",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - AAS PADEL TEAM VS ASC PADEL TEAM",
   "views": 98,
-  "teams": [
-   "AAS",
-   "ASC"
-  ],
+  "home": "AAS",
+  "away": "ASC",
   "mw": null,
-  "ts": 0
+  "pos": 33
  },
  {
   "id": "jfaghmCONus",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - BLACKSTEEL PADEL CLUB VS ONIC PADEL",
   "views": 711,
-  "teams": [
-   "Blacksteel",
-   "ONIC"
-  ],
+  "home": "Blacksteel",
+  "away": "ONIC",
   "mw": null,
-  "ts": 0
+  "pos": 34
  },
  {
   "id": "kEYv5bjneeQ",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - AAS PADEL TEAM VS AUBRY PADEL INDONESIA",
   "views": 157,
-  "teams": [
-   "AAS",
-   "Aubry"
-  ],
+  "home": "AAS",
+  "away": "Aubry",
   "mw": null,
-  "ts": 0
+  "pos": 35
  },
  {
   "id": "yQtXaQSATls",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS YASIKA PADEL CLUB",
   "views": 260,
-  "teams": [
-   "Dewa United",
-   "Yasika"
-  ],
+  "home": "Dewa United",
+  "away": "Yasika",
   "mw": null,
-  "ts": 0
+  "pos": 36
  },
  {
   "id": "uRbovU0YZL4",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - EXODIA VS BELIO MIDNIGHT BORNEO",
   "views": 172,
-  "teams": [
-   "Belio Midnight",
-   "Exodia"
-  ],
+  "home": "Exodia",
+  "away": "Belio Midnight",
   "mw": null,
-  "ts": 0
+  "pos": 37
  },
  {
   "id": "_bUJyLkeSvg",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - EXODIA VS AUBRY PADEL INDONESIA",
   "views": 186,
-  "teams": [
-   "Aubry",
-   "Exodia"
-  ],
+  "home": "Exodia",
+  "away": "Aubry",
   "mw": null,
-  "ts": 0
+  "pos": 39
  },
  {
   "id": "U3fOoLI2vy8",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - EXODIA VS BLACKSTEEL PADEL CLUB",
   "views": 175,
-  "teams": [
-   "Blacksteel",
-   "Exodia"
-  ],
+  "home": "Exodia",
+  "away": "Blacksteel",
   "mw": null,
-  "ts": 0
+  "pos": 40
  },
  {
   "id": "nTGL7cZcYdg",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS AAS PADEL TEAM",
   "views": 177,
-  "teams": [
-   "AAS",
-   "Dewa United"
-  ],
+  "home": "Dewa United",
+  "away": "AAS",
   "mw": null,
-  "ts": 0
+  "pos": 41
  },
  {
   "id": "B0T24SBMMXE",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - ASC PADEL TEAM VS ROSIADE PADEL CLUB",
   "views": 241,
-  "teams": [
-   "ASC",
-   "Rosiade"
-  ],
+  "home": "ASC",
+  "away": "Rosiade",
   "mw": null,
-  "ts": 0
+  "pos": 42
  },
  {
   "id": "1TiO09JEybo",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS YASIKA PADEL CLUB",
   "views": 406,
-  "teams": [
-   "Aubry",
-   "Yasika"
-  ],
+  "home": "Aubry",
+  "away": "Yasika",
   "mw": null,
-  "ts": 0
+  "pos": 43
  },
  {
   "id": "8iloLO9NKdQ",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - ASC PADEL TEAM VS BELIO MIDNIGHT BORNEO",
   "views": 145,
-  "teams": [
-   "ASC",
-   "Belio Midnight"
-  ],
+  "home": "ASC",
+  "away": "Belio Midnight",
   "mw": null,
-  "ts": 0
+  "pos": 44
  },
  {
   "id": "fu-QaczaYpU",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS EXODIA",
   "views": 396,
-  "teams": [
-   "Aubry",
-   "Exodia"
-  ],
+  "home": "Aubry",
+  "away": "Exodia",
   "mw": null,
-  "ts": 0
+  "pos": 45
  },
  {
   "id": "JOzrAO0iJlA",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - ASC PADEL TEAM VS BLACKSTEEL PADEL",
   "views": 126,
-  "teams": [
-   "ASC",
-   "Blacksteel"
-  ],
+  "home": "ASC",
+  "away": "Blacksteel",
   "mw": null,
-  "ts": 0
+  "pos": 46
  },
  {
   "id": "_RD30sLOSv0",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - AUBRY PADEL INDONESIA VS DEWA UNITED BANTEN",
   "views": 968,
-  "teams": [
-   "Aubry",
-   "Dewa United"
-  ],
+  "home": "Aubry",
+  "away": "Dewa United",
   "mw": null,
-  "ts": 0
+  "pos": 47
  },
  {
   "id": "ryqc1Sp0BMc",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - ASC PADEL TEAM VS DEWA UNITED PADEL BANTEN",
   "views": 171,
-  "teams": [
-   "ASC",
-   "Dewa United"
-  ],
+  "home": "ASC",
+  "away": "Dewa United",
   "mw": null,
-  "ts": 0
+  "pos": 48
  },
  {
   "id": "F0zZk6oSpE8",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - BLACKSTEEL PADEL VS EXODIA",
   "views": 198,
-  "teams": [
-   "Blacksteel",
-   "Exodia"
-  ],
+  "home": "Blacksteel",
+  "away": "Exodia",
   "mw": null,
-  "ts": 0
+  "pos": 49
  },
  {
   "id": "hJvmjeDoUp4",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - BLACKSTEEL PADEL VS ROSIADE PADEL CLUB",
   "views": 312,
-  "teams": [
-   "Blacksteel",
-   "Rosiade"
-  ],
+  "home": "Blacksteel",
+  "away": "Rosiade",
   "mw": null,
-  "ts": 0
+  "pos": 50
  },
  {
   "id": "n40ceAs2B6A",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - ASC PADEL TEAM VS YASIKA PADEL CLUB",
   "views": 230,
-  "teams": [
-   "ASC",
-   "Yasika"
-  ],
+  "home": "ASC",
+  "away": "Yasika",
   "mw": null,
-  "ts": 0
+  "pos": 51
  },
  {
   "id": "wZ88z8fG4hA",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - BLACKSTEEL PADEL VS AAS PADEL CLUB",
   "views": 365,
-  "teams": [
-   "AAS",
-   "Blacksteel"
-  ],
+  "home": "Blacksteel",
+  "away": "AAS",
   "mw": null,
-  "ts": 0
+  "pos": 52
  },
  {
   "id": "P-RlQS_hSz0",
   "channel": "House of Amartha",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ASC PADEL TEAM VS ONIC PADEL",
   "views": 212,
-  "teams": [
-   "ASC",
-   "ONIC"
-  ],
+  "home": "ASC",
+  "away": "ONIC",
   "mw": null,
-  "ts": 0
+  "pos": 53
  },
  {
   "id": "Ei25u_kePJQ",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS EXODIA",
   "views": 427,
-  "teams": [
-   "Dewa United",
-   "Exodia"
-  ],
+  "home": "Dewa United",
+  "away": "Exodia",
   "mw": null,
-  "ts": 0
+  "pos": 54
  },
  {
   "id": "J3ulumVK9ss",
   "channel": "House of Amartha",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ROSIADE PADEL CLUB VS ONIC PADEL",
   "views": 262,
-  "teams": [
-   "ONIC",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "ONIC",
   "mw": null,
-  "ts": 0
+  "pos": 55
  },
  {
   "id": "I3BVHKpGny0",
   "channel": "House of Amartha",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ROSIADE PADEL CLUB VS YASIKA PADEL CLUB",
   "views": 903,
-  "teams": [
-   "Rosiade",
-   "Yasika"
-  ],
+  "home": "Rosiade",
+  "away": "Yasika",
   "mw": null,
-  "ts": 0
+  "pos": 56
  },
  {
   "id": "hRvXGu2EPUk",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS ASC PADEL TEAM",
   "views": 492,
-  "teams": [
-   "ASC",
-   "Dewa United"
-  ],
+  "home": "Dewa United",
+  "away": "ASC",
   "mw": null,
-  "ts": 0
+  "pos": 57
  },
  {
   "id": "hpSyozhEhgQ",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - DEWA UNITED PADEL BANTEN VS BLACKSTEEL PADEL",
   "views": 258,
-  "teams": [
-   "Blacksteel",
-   "Dewa United"
-  ],
+  "home": "Dewa United",
+  "away": "Blacksteel",
   "mw": null,
-  "ts": 0
+  "pos": 58
  },
  {
   "id": "Hola2S4shpg",
   "channel": "House of Amartha",
   "title": "INDONESIAN PADEL LEAGUE 2026 - ROSIADE PADEL CLUB VS BELIO MINDNIGHT BORNEO",
   "views": 301,
-  "teams": [
-   "Belio Midnight",
-   "Rosiade"
-  ],
+  "home": "Rosiade",
+  "away": "Belio Midnight",
   "mw": null,
-  "ts": 0
+  "pos": 59
  },
  {
   "id": "b5IWI2H7C4U",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - ONIC PADEL VS AUBRY PADEL INDONESIA",
   "views": 576,
-  "teams": [
-   "Aubry",
-   "ONIC"
-  ],
+  "home": "ONIC",
+  "away": "Aubry",
   "mw": null,
-  "ts": 0
+  "pos": 60
  },
  {
   "id": "KvbHDQDRLnM",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - YASIKA PADEL CLUB VS AAS PADEL TEAM",
   "views": 1800,
-  "teams": [
-   "AAS",
-   "Yasika"
-  ],
+  "home": "Yasika",
+  "away": "AAS",
   "mw": null,
-  "ts": 0
+  "pos": 61
  },
  {
   "id": "UgRbSWxnm40",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - YASIKA PADEL CLUB VS DEWA UNITED PADEL BANTEN",
   "views": 1600,
-  "teams": [
-   "Dewa United",
-   "Yasika"
-  ],
+  "home": "Yasika",
+  "away": "Dewa United",
   "mw": null,
-  "ts": 0
+  "pos": 62
  },
  {
   "id": "yTI69BOI3AE",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - ONIC PADEL VS ASC PADEL TEAM",
   "views": 916,
-  "teams": [
-   "ASC",
-   "ONIC"
-  ],
+  "home": "ONIC",
+  "away": "ASC",
   "mw": null,
-  "ts": 0
+  "pos": 63
  },
  {
   "id": "1jYo1PPD-UQ",
   "channel": "House of Amartha",
   "title": "INDONESIA PADEL LEAGUE 2026 - YASIKA PADEL CLUB VS ROSIADE PADEL CLUB",
   "views": 2200,
-  "teams": [
-   "Rosiade",
-   "Yasika"
-  ],
+  "home": "Yasika",
+  "away": "Rosiade",
   "mw": null,
-  "ts": 0
+  "pos": 64
  }
 ]
