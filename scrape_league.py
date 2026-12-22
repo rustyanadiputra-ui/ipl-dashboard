@@ -55,8 +55,15 @@ def skor():
     for g in games:
         cat = "women" if "WOMEN" in g["name"].upper() else "men"
         rows = get(f"{SKOR}/games/{g['id']}/leaderboard").json()
-        boards[cat] = [{"team": team_of(r["name"]), "played": r["total_match"], "win": r["win"],
-                        "lose": r["lose"], "diff": r["diff"], "points": r["points"]} for r in rows]
+        seen, board = set(), []
+        for r in rows:  # SKOR mengulang baris per pemain pasangan; ambil sekali per tim
+            t = team_of(r["name"])
+            if t in seen:
+                continue
+            seen.add(t)
+            board.append({"team": t, "played": r["total_match"], "win": r["win"],
+                          "lose": r["lose"], "diff": r["diff"], "points": r["points"]})
+        boards[cat] = board
     return matches, boards
 
 
