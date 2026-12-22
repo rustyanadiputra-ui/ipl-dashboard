@@ -47,6 +47,14 @@ def run():
                 print(name, "GAGAL", ex)
             (OUT / f"{name}_api.json").write_text(json.dumps(apis, ensure_ascii=False)[:20_000_000], encoding="utf-8")
             pg.close()
+        # bundle JS situs IPL (jadwal kemungkinan tertanam di sini)
+        pg = b.new_page()
+        pg.goto(PAGES["ipl_jadwal"], wait_until="networkidle")
+        for src in pg.eval_on_selector_all("script[src]", "els => els.map(e => e.src)"):
+            if "/assets/" in src:
+                r = pg.request.get(src)
+                (OUT / "ipl_bundle.js").write_text(r.text(), encoding="utf-8")
+                print("bundle", src, len(r.text()))
         b.close()
 
 if __name__ == "__main__":
