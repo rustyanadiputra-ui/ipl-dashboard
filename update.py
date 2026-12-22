@@ -181,6 +181,7 @@ def main():
     m = re.search(r"const D=(\{.*?\});\n", html, re.S)
     old = json.loads(m.group(1))
     videos = collect()
+    (HERE / "videos.json").write_text(json.dumps(sorted(videos, key=lambda v: v["ts"]), ensure_ascii=False, indent=1), encoding="utf-8")
     s = summarize(group_matches(videos))
     s["updated"] = tanggal_wib()
     print(f"Video: {len(videos)} | laga: {s['n_matches']} (lama {old['n_matches']}) | "
