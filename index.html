@@ -80,8 +80,8 @@ tr.f td:nth-child(2){color:var(--acc)}
 </section>
 <section id="t-kls" class="tp">
  <div class="seg" data-g="kc"><button data-v="men" class="on">Putra</button><button data-v="women">Putri</button></div>
- <div class="card"><h2>Klasemen resmi</h2><p class="note">Dari SKOR (urutan sesuai SKOR), dihitung per partai. Kolom view = total penonton YouTube tim itu.</p>
- <div class="tw"><table id="kTbl"><thead><tr><th class="n">#</th><th>Tim</th><th class="n">Main</th><th class="n">M</th><th class="n">K</th><th class="n hm">Selisih</th><th class="n">Poin</th><th class="n">View</th></tr></thead><tbody></tbody></table></div></div>
+ <div class="card"><h2>Klasemen resmi</h2><p class="note">Klasemen resmi Squad Battle dari SKOR. Selisih partai &amp; selisih set ikut tabel SKOR. View = total penonton YouTube tim.</p>
+ <div class="tw"><table id="kTbl"><thead><tr><th class="n">#</th><th>Tim</th><th class="n">Main</th><th class="n">M/K</th><th class="n">Poin</th><th class="n hm">± Partai</th><th class="n hm">± Set</th><th class="n">View</th></tr></thead><tbody></tbody></table></div></div>
 </section>
 <section id="t-hsl" class="tp">
  <select id="hTeam" class="sel"></select>
@@ -160,8 +160,9 @@ function fxHtml(f,showDet){const k=f.home+'|'+f.away,v=vMatch[k],foc=f.home===F|
  const det=showDet?`<div class="det">${f.rubbers.map(r=>{const aw2=r.sa>r.sb,bw=r.sb>r.sa;return `<div class="rb"><span class="c">${esc(r.court)}</span><span class="p ${r.done?(aw2?'w':'l'):''}">${r.a.map(esc).join('<br>')||'-'}</span><span class="s">${r.sets.length?r.sets.map(x=>x[0]+'-'+x[1]).join('<br>'):'–'}</span><span class="p r ${r.done?(bw?'w':'l'):''}">${r.b.map(esc).join('<br>')||'-'}</span></div>`}).join('')}</div>`:'';
  return `<div class="fx${foc?' foc':''}">${meta}<div class="row"><span class="tm ${cl(hw,aw)}${f.home===F?' f':''}">${esc(f.home)}</span>${mid}<span class="tm r ${cl(aw,hw)}${f.away===F?' f':''}">${esc(f.away)}</span></div>${det}</div>`;}
 function drawLeague(){
+ const sg=x=>x==null?'-':(x>0?'+':'')+x;
  const st=((LG.standings||{})[segVal.kc]||[]).filter((r,i,a)=>a.findIndex(x=>x.team===r.team)===i);
- $('kTbl').querySelector('tbody').innerHTML=st.length?st.map((r,i)=>`<tr class="${r.team===F?'f':''}"><td class="n">${i+1}</td><td>${esc(r.team)}</td><td class="n">${r.played}</td><td class="n">${r.win}</td><td class="n">${r.lose}</td><td class="n hm">${r.diff>0?'+':''}${r.diff}</td><td class="n"><b>${r.points}</b></td><td class="n">${vTeam[r.team]?fmt(vTeam[r.team].v):'-'}</td></tr>`).join(''):'<tr><td colspan="8">Data belum tersedia</td></tr>';
+ $('kTbl').querySelector('tbody').innerHTML=st.length?st.map((r,i)=>`<tr class="${r.team===F?'f':''}"><td class="n">${i+1}</td><td>${esc(r.team)}</td><td class="n">${r.played}</td><td class="n">${r.win}/${r.lose}</td><td class="n"><b>${r.points}</b></td><td class="n hm">${sg(r.mdiff)}</td><td class="n hm">${sg(r.sdiff)}</td><td class="n">${vTeam[r.team]?fmt(vTeam[r.team].v):'-'}</td></tr>`).join(''):'<tr><td colspan="8">Data belum tersedia</td></tr>';
  const ht=$('hTeam').value,flt=f=>!ht||f.home===ht||f.away===ht;
  const isPast=f=>pDate(f.s.date)&&pDate(f.s.date)<today0;
  const up=fxSorted.filter(f=>!f.done&&flt(f)&&!isPast(f)).slice(0,6),pend=fxSorted.filter(f=>!f.done&&flt(f)&&isPast(f)),dn=fxSorted.filter(f=>f.done&&flt(f)).reverse();

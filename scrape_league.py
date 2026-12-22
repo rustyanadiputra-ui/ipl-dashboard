@@ -54,16 +54,11 @@ def skor():
     boards = {}
     for g in games:
         cat = "women" if "WOMEN" in g["name"].upper() else "men"
-        rows = get(f"{SKOR}/games/{g['id']}/leaderboard").json()
-        seen, board = set(), []
-        for r in rows:  # SKOR mengulang baris per pemain pasangan; ambil sekali per tim
-            t = team_of(r["name"])
-            if t in seen:
-                continue
-            seen.add(t)
-            board.append({"team": t, "played": r["total_match"], "win": r["win"],
-                          "lose": r["lose"], "diff": r["diff"], "points": r["points"]})
-        boards[cat] = board
+        # klasemen resmi "Squad Battle" SKOR (sama dengan tabel di event.skorapp.id/games/<id>/squad-battle)
+        rows = get(f"{SKOR}/games/{g['id']}/squad-battle-leaderboard").json()
+        boards[cat] = [{"team": team_of(r["squad_name"]), "played": r["battle_total"], "win": r["battle_win"],
+                        "lose": r["battle_lose"], "tie": r.get("battle_tie", 0), "points": r["battle_points"],
+                        "mdiff": r["match_win"] - r["match_lose"], "sdiff": r["match_score_diff"]} for r in rows]
     return matches, boards
 
 
