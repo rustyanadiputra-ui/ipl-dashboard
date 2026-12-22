@@ -189,14 +189,13 @@ def tanggal_wib():
     return f"{n.day} {BULAN[n.month-1]} {n.year}, {n:%H.%M} WIB"
 
 
-def main():
-    html = INDEX.read_text(encoding="utf-8")
+def update_views(html):
     m = re.search(r"const D=(\{.*?\});\n", html, re.S)
     old = json.loads(m.group(1))
     today = tanggal_wib().split(",")[0]
     if os.environ.get("EVENT") == "schedule" and str(old.get("updated", "")).startswith(today + ","):
         print(f"Sudah ter-update hari ini ({old['updated']}). Jadwal cadangan dilewati.")
-        return 0
+        return html, False
     videos = collect()
     (HERE / "videos.json").write_text(json.dumps(videos, ensure_ascii=False, indent=1), encoding="utf-8")
     s = summarize(group_matches(videos))
@@ -204,17 +203,50 @@ def main():
     print(f"Video: {len(videos)} | laga: {s['n_matches']} (lama {old['n_matches']}) | "
           f"total view: {s['total_views']:,} (lama {old['total_views']:,})")
     if s["n_matches"] < 0.9 * old["n_matches"] or s["total_views"] < 0.95 * old["total_views"]:
-        print("Hasil tarikan lebih kecil dari data lama (kemungkinan YouTube membatasi). "
-              "Data lama dipertahankan.")
-        return 0
+        print("Hasil tarikan view lebih kecil dari data lama. Data view lama dipertahankan.")
+        return html, True
     for ch, v in old.get("channels", {}).items():
         if s["channels"].get(ch, 0) < 0.9 * v:
-            print(f"Data kanal {ch} turun jauh ({s['channels'].get(ch, 0):,} vs {v:,}), kemungkinan gagal ditarik. "
-                  "Data lama dipertahankan.")
-            return 0
-    new = html[:m.start(1)] + json.dumps(s, ensure_ascii=False) + html[m.end(1):]
-    INDEX.write_text(new, encoding="utf-8")
-    print("index.html diperbarui:", s["updated"])
+            print(f"Data kanal {ch} turun jauh ({s['channels'].get(ch, 0):,} vs {v:,}). Data view lama dipertahankan.")
+            return html, True
+    return html[:m.start(1)] + json.dumps(s, ensure_ascii=False) + html[m.end(1):], True
+
+
+def update_league(html):
+    from scrape_league import collect_league
+    m = re.search(r"const L=(\{.*?\});\n", html, re.S)
+    old = json.loads(m.group(1)) if m else {}
+    new = collect_league()
+    L = dict(old)
+    L.setdefault("ok", {})
+    if new["ok"].get("skor") and len([f for f in new["fixtures"] if f["done"]]) >= len([f for f in old.get("fixtures", []) if f.get("done")]):
+        for k in ("fixtures", "standings", "players"):
+            L[k] = new[k]
+        L["skor_updated"] = tanggal_wib()
+    else:
+        print("Data SKOR lama dipertahankan.")
+    if new["ok"].get("jadwal") and len(new["schedule"]) >= 0.8 * len(old.get("schedule", [])):
+        L["schedule"] = new["schedule"]
+        L["jadwal_updated"] = tanggal_wib()
+    else:
+        print("Data jadwal lama dipertahankan.")
+    L["ok"] = new["ok"]
+    js = json.dumps(L, ensure_ascii=False)
+    if m:
+        return html[:m.start(1)] + js + html[m.end(1):]
+    return html.replace("<script>\nconst D=", "<script>\nconst L=" + js + ";\nconst D=", 1)
+
+
+def main():
+    html = INDEX.read_text(encoding="utf-8")
+    html, ran = update_views(html)
+    if ran:
+        try:
+            html = update_league(html)
+        except Exception as ex:
+            print("Update data liga gagal:", ex)
+    INDEX.write_text(html, encoding="utf-8")
+    print("Selesai.")
     return 0
 
 

@@ -10,7 +10,7 @@ on:
     - cron: "37 11 * * *"  # 18.37 WIB (cadangan)
   workflow_dispatch:       # bisa dijalankan manual dari tab Actions
   push:                    # jalan juga tiap kali script/workflow diubah
-    paths: ["update.py", ".github/workflows/update.yml"]
+    paths: ["update.py", "scrape_league.py", ".github/workflows/update.yml"]
 
 permissions:
   contents: write
