@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "17 1 * * *"  # tiap hari 08.17 WIB
   workflow_dispatch:       # bisa dijalankan manual dari tab Actions
+  push:                    # jalan juga tiap kali script/workflow diubah
+    paths: ["update.py", ".github/workflows/update.yml"]
 
 permissions:
   contents: write
